@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#12283a">
 <link rel="icon" href="data:,">
-<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 지역별 여행 코스 링크 모음. 강릉 01 짬뽕순두부 1박 2일 코스의 맛집·숙소·1박 2일 일정을 한 페이지에 정리했습니다.">
+<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 지역별 여행 코스 링크 모음. 강릉 01 짬뽕순두부 1박 2일(동화가든 본점)과 속초 02 닭강정 1박 2일(만석닭강정 본점) 코스의 맛집·숙소·1박 2일 일정을 한 페이지에 정리했습니다.">
 <title>한끼한밤 · 여행 코스 링크 허브</title>
 <style>
   :root{
@@ -124,7 +124,7 @@
 
   <!-- 여행 코스 목록 -->
   <section class="block" id="courses">
-    <h2><span class="num">01</span> 여행 코스 <small>현재 1개 코스</small></h2>
+    <h2><span class="num">01</span> 여행 코스 <small>현재 2개 코스</small></h2>
 
     <article class="card">
       <div class="card-top">
@@ -138,8 +138,25 @@
         <li>프로필 링크 <strong>'강릉 01'</strong></li>
         <li><span class="stamp">2026-12-29 조회 기준</span></li>
       </ul>
-      <a class="btn" href="./gangneung01/">
+      <a class="btn" data-course="gangneung01" href="./gangneung01/">
         <span class="btn-label">강릉 01 링크 모음 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>속초 02 · 닭강정 1박 2일</h3>
+        <span class="badge">1박 2일</span>
+      </div>
+      <p class="region">강원 · 속초</p>
+      <p class="addr">만석닭강정 본점 · 속초 마리나베이 · 라마다 바이윈덤 속초</p>
+      <ul class="meta">
+        <li>맛집 1곳 · 숙소 2곳 · 1박 2일 일정을 한 페이지에</li>
+        <li>프로필 링크 <strong>'속초 02'</strong></li>
+        <li><span class="stamp">2026-12-30 조회 기준</span></li>
+      </ul>
+      <a class="btn" data-course="sokcho02" href="./sokcho02/">
+        <span class="btn-label">속초 02 링크 모음 보기</span><span class="arrow">→</span>
       </a>
     </article>
   </section>
@@ -148,8 +165,8 @@
   <section class="block" id="contact">
     <h2><span class="num">02</span> 지역업체 광고·협업 문의</h2>
     <div class="card">
-      <p class="contact-copy">강릉 지역 업체의 숙소·식당 소개와 광고·협업 문의를 받습니다.</p>
-      <a class="btn gold" id="adInquiry" href="mailto:kyotei22@gmail.com?subject=%5B%ED%95%9C%EB%81%BC%ED%95%9C%EB%B0%A4%20%EA%B0%95%EB%A6%89%201%ED%98%B8%5D%20%EC%A7%80%EC%97%AD%EC%97%85%EC%B2%B4%20%EA%B4%91%EA%B3%A0%C2%B7%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
+      <p class="contact-copy">강릉·속초 지역 업체의 숙소·식당 소개와 광고·협업 문의를 받습니다.</p>
+      <a class="btn gold" id="adInquiry" href="mailto:kyotei22@gmail.com?subject=%5B%ED%95%9C%EB%81%BC%ED%95%9C%EB%B0%A4%20%EC%A7%80%EC%97%AD%EC%97%85%EC%B2%B4%20%EA%B4%91%EA%B3%A0%C2%B7%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
         <span class="btn-label">📩 지역업체 광고·협업 문의</span><span class="arrow">→</span>
       </a>
     </div>
@@ -171,7 +188,11 @@
     var q = new URLSearchParams(location.search), f = new URLSearchParams();
     ["utm_source", "utm_medium", "utm_content"].forEach(function(k){ if(q.get(k)) f.set(k, q.get(k)); });
     var s = f.toString();
-    if(s) document.querySelector('a.btn[href="./gangneung01/"]').setAttribute("href", "./gangneung01/?" + s);
+    if(!s) return;
+    document.querySelectorAll('a.btn[data-course]').forEach(function(a){
+      var base = a.getAttribute("href").split("?")[0];
+      a.setAttribute("href", base + "?" + s);
+    });
   })();
 </script>
 </body>
