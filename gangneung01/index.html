@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12283a">
+<link rel="icon" href="data:,">
+<meta name="description" content="짬뽕순두부 하나로 끝내는 강릉 1박 2일 — 동화가든 본점, 바다 보이는 숙소 2곳, 짬뽕순두부 밀키트 링크 모음 (2026-12-29 조회 기준)">
+<title>강릉 1박 2일 · 짬뽕순두부 링크 허브</title>
+<style>
+  :root{
+    --cream:#f7f1e5; --cream-2:#fffaf0; --ink:#1d2730; --sub:#5c6771;
+    --navy:#12283a; --navy-2:#1e4058; --espresso:#2b1c11; --gold:#c3924a; --gold-2:#e0b878;
+    --line:rgba(43,28,17,.10); --warn-bg:#fdeceb; --warn:#b3261e;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--cream); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-.01em;
+    word-break:keep-all;
+    padding-bottom:32px;
+  }
+  .wrap{max-width:480px; margin:0 auto; padding:0 16px}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.92em; background:rgba(18,40,58,.07); padding:1px 4px; border-radius:4px}
+
+  /* ── 관리자 체험 상태 경고 배너 ── */
+  .admin-banner{margin:12px 0 0; padding:12px 14px; border-radius:14px; background:#fdeceb; border:2px solid #b3261e; color:#7a1a14; font-size:13.5px; line-height:1.5}
+  .admin-banner[hidden]{display:none}
+  .admin-banner .aw-title{margin:0; font-weight:800}
+  .admin-banner .aw-meta{margin:6px 0 0; font-size:12px; color:#8a3a34; font-weight:600}
+
+  /* ── 히어로 ── */
+  .hero{
+    margin:0 -16px 18px; padding:26px 20px 24px;
+    background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 62%,#24506b 100%);
+    color:var(--cream); border-radius:0 0 26px 26px;
+    position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:""; position:absolute; right:-40px; top:-40px; width:180px; height:180px;
+    border-radius:50%; background:radial-gradient(circle,rgba(224,184,120,.28),rgba(224,184,120,0) 70%);
+  }
+  .kicker{
+    display:flex; align-items:center; gap:10px;
+    font-size:12px; letter-spacing:.22em; color:var(--gold-2); font-weight:600;
+  }
+  .kicker::before{content:""; width:26px; height:2px; background:var(--gold-2); border-radius:2px}
+  .hero h1{
+    margin:12px 0 0; font-size:27px; line-height:1.34; font-weight:700; letter-spacing:-.02em;
+    font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",Georgia,serif;
+  }
+  .hero-sub{
+    margin:14px 0 0; display:inline-flex; align-items:center; gap:8px;
+    padding:7px 14px; border-radius:999px; border:1px solid rgba(224,184,120,.55);
+    background:rgba(10,20,30,.35); font-size:13.5px; color:#f4ead6;
+  }
+  .hero-sub .dot{width:6px; height:6px; border-radius:50%; background:var(--gold-2); display:inline-block}
+  .hero-tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; position:relative; z-index:1}
+  .hero-tag{
+    display:inline-flex; align-items:center; gap:5px; padding:4px 11px; border-radius:999px;
+    background:rgba(10,20,30,.38); border:1px solid rgba(224,184,120,.35);
+    font-size:12px; color:#f4ead6; line-height:1.4;
+  }
+  .hero-tag[hidden]{display:none}
+  .hero-tag b{color:var(--gold-2); font-weight:700}
+
+  /* ── 섹션 ── */
+  .block{margin:22px 0 0}
+  .block > h2{
+    display:flex; align-items:center; gap:8px; margin:0 0 10px;
+    font-size:15px; font-weight:700; color:var(--navy); letter-spacing:.02em;
+  }
+  .block > h2 .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:26px; height:22px; padding:0 6px; border-radius:6px;
+    background:var(--gold); color:#fff; font-size:12px; font-weight:700; letter-spacing:.02em;
+  }
+  .block > h2 small{font-weight:500; color:var(--sub); font-size:12px; letter-spacing:0}
+
+  .card{
+    background:var(--cream-2); border:1px solid var(--line); border-radius:18px;
+    padding:16px 16px 14px; margin:0 0 10px;
+    box-shadow:0 4px 14px rgba(43,28,17,.06);
+  }
+  .card-top{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+  .card h3{margin:0; font-size:17.5px; font-weight:700; letter-spacing:-.02em; line-height:1.35}
+  .card.plain h3{font-size:16px}
+  .badge{
+    flex:none; display:inline-flex; align-items:center; gap:5px;
+    padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700;
+    background:rgba(18,40,58,.07); color:var(--navy); white-space:nowrap;
+  }
+  .badge.warn{background:var(--warn-bg); color:var(--warn)}
+  .badge.warn::before{content:"!"; display:inline-flex; align-items:center; justify-content:center;
+    width:14px; height:14px; border-radius:50%; background:var(--warn); color:#fff; font-size:10px; line-height:1}
+  .addr{margin:8px 0 0; font-size:13.5px; color:var(--sub)}
+  .meta{margin:8px 0 0; padding:0; list-style:none; font-size:13.5px; color:#3d4852}
+  .meta li{position:relative; padding-left:11px; margin:3px 0}
+  .meta li::before{content:""; position:absolute; left:0; top:.62em; width:4px; height:4px; border-radius:50%; background:var(--gold)}
+  .price{margin:8px 0 0; font-size:13.5px; color:var(--sub)}
+  .price strong{color:var(--espresso); font-size:15px; font-weight:700}
+  .stamp{display:inline-block; font-size:11.5px; color:#6e7880; letter-spacing:-.01em}
+  .notice-line{margin:10px 0 0; font-size:12.5px; line-height:1.6; color:#4a5560}
+  .notice-box{
+    margin:0 0 10px; padding:10px 12px; border-radius:12px;
+    background:rgba(18,40,58,.06); border:1px dashed rgba(18,40,58,.25);
+    color:#2e3c47; font-size:12.5px; line-height:1.6;
+  }
+  .notice-box strong{color:var(--espresso)}
+  .aff-note{
+    margin:0 0 10px; padding:9px 12px; border-radius:12px;
+    background:rgba(195,146,74,.14); border:1px solid rgba(195,146,74,.5);
+    color:#5a3b14; font-size:12.5px; line-height:1.55; font-weight:700;
+  }
+
+  /* ── 버튼 ── */
+  .btn{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    margin-top:12px; min-height:52px; padding:0 18px;
+    border-radius:14px; background:var(--navy); color:#fbf5e8;
+    font-size:15.5px; font-weight:700; text-decoration:none; letter-spacing:-.01em;
+    box-shadow:0 3px 0 rgba(9,20,30,.9);
+    transition:transform .06s ease, background .15s ease;
+  }
+  .btn:active{transform:translateY(2px); box-shadow:0 1px 0 rgba(9,20,30,.9)}
+  .btn .arrow{font-weight:400; font-size:18px; color:var(--gold-2)}
+  .btn.is-partner{background:linear-gradient(180deg,#1e4058,#12283a)}
+  .btn.gold{background:linear-gradient(180deg,#d7a55a,#b9813a); color:#241707; box-shadow:0 3px 0 #8a5e28}
+  .btn.gold .arrow{color:#241707}
+  .btn.danger{background:#8e2b24; box-shadow:0 3px 0 #5f1b16; width:100%; margin-top:8px}
+  .btn.small{min-height:42px; margin-top:0; padding:0 14px; font-size:13px; flex:none; display:inline-flex; gap:8px; box-shadow:0 2px 0 #8a5e28}
+  a.btn:focus-visible, button.btn:focus-visible{outline:3px solid var(--gold-2); outline-offset:2px}
+
+  /* ── 1박 2일 일정 ── */
+  .itinerary{padding:14px 16px}
+  .day-head{display:inline-flex; padding:3px 10px; border-radius:999px; background:var(--navy); color:var(--gold-2); font-size:12px; font-weight:700; margin:8px 0 6px}
+  .day-head:first-child{margin-top:0}
+  .timeline{list-style:none; margin:0; padding:0}
+  .timeline li{display:flex; align-items:flex-start; gap:10px; padding:6px 0; border-bottom:1px solid rgba(43,28,17,.07); font-size:13.5px}
+  .timeline li:last-child{border-bottom:0}
+  .timeline .time{flex:none; width:52px; font-weight:700; color:var(--navy); font-variant-numeric:tabular-nums}
+  .timeline .what{flex:1; min-width:0; color:#2e3c47}
+  .timeline .what small{display:block; font-size:11.5px; color:var(--sub); margin-top:2px; line-height:1.45}
+
+  /* ── 문의 ── */
+  .contact-copy{margin:0 0 2px; font-size:13.5px; color:#3d4852; line-height:1.6}
+
+  /* ── 푸터 고지 ── */
+  .foot{
+    margin:26px 0 0; padding:16px 16px 18px; border-radius:16px;
+    background:rgba(43,28,17,.045); color:#4c5761; font-size:12.5px; line-height:1.65;
+  }
+  .foot p{margin:0 0 6px}
+  .foot p:last-child{margin-bottom:0}
+  .foot strong{color:var(--espresso)}
+  .foot .tiny{color:#8a8f94; font-size:11.5px; letter-spacing:.04em; margin-top:10px}
+
+  /* ── 관리자 모드 (?admin) ── */
+  .admin{margin:26px 0 0}
+  .admin[hidden]{display:none}
+  .admin-head{display:flex; align-items:center; justify-content:space-between; margin:0 0 10px}
+  .admin-head h2{margin:0; font-size:16px; color:var(--navy)}
+  .admin-tag{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12px;
+    background:var(--navy); color:var(--gold-2); padding:3px 8px; border-radius:6px}
+  .admin-card{background:#fff; border:1px dashed var(--gold); border-radius:16px; padding:14px; margin:0 0 10px}
+  .admin-card h3{margin:0 0 8px; font-size:14.5px; color:var(--navy)}
+  .hint{margin:0 0 10px; font-size:12px; color:var(--sub); line-height:1.55}
+  .admin-row{display:flex; align-items:center; justify-content:space-between; padding:7px 0;
+    border-bottom:1px solid rgba(43,28,17,.07); font-size:13.5px; gap:10px}
+  .admin-row:last-child{border-bottom:0}
+  .admin-row .lbl{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .admin-row .cnt{font-variant-numeric:tabular-nums; font-weight:700; color:var(--navy); white-space:nowrap}
+  .admin-row.total{font-weight:700}
+  .bar{height:5px; border-radius:3px; background:rgba(18,40,58,.08); margin:0 0 8px; overflow:hidden}
+  .bar > i{display:block; height:100%; background:linear-gradient(90deg,var(--gold),var(--gold-2)); width:0}
+  .status-grid{display:grid; grid-template-columns:auto 1fr; gap:6px 10px; font-size:12.5px; margin:0 0 10px}
+  .status-grid dt{color:var(--sub); white-space:nowrap}
+  .status-grid dd{margin:0; color:var(--ink); font-weight:600; word-break:break-all}
+  .tag-inline{font-size:11px; font-weight:600; color:var(--gold); margin-left:6px}
+  .json-area{
+    width:100%; min-height:210px; padding:10px; border-radius:10px;
+    border:1px solid rgba(43,28,17,.18); background:#fdfaf3;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:11.5px; line-height:1.5; color:var(--ink); resize:vertical;
+  }
+  .json-area:focus{outline:2px solid var(--gold); border-color:var(--gold)}
+  .json-row{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:8px}
+  .json-row .status{font-size:11.5px; color:var(--sub); flex:1; min-width:0}
+  .json-row .status.ok{color:#1c6b3a}
+  .json-row .status.err{color:var(--warn)}
+  .admin details{margin-top:10px; font-size:12px; color:var(--sub)}
+  .admin pre{white-space:pre-wrap; word-break:break-all; background:#fdfaf3; border:1px solid rgba(43,28,17,.1);
+    border-radius:10px; padding:10px; font-size:11.5px; margin:8px 0 0; max-height:240px; overflow:auto}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- 관리자 모드 체험 상태 경고 배너 -->
+  <div class="admin-banner" id="adminWarning" role="alert" hidden>
+    <p class="aw-title">⚠ 현재 체험 상태 — 실제 수익 미발생 (links.json에 제휴 링크 등록 후 재배포 필요)</p>
+    <p class="aw-meta" id="adminWarningMeta"></p>
+  </div>
+
+  <header class="hero">
+    <div class="kicker">GANGNEUNG · EP.01</div>
+    <h1>짬뽕순두부 하나로<br>끝내는 강릉 1박 2일</h1>
+    <p class="hero-sub"><span class="dot"></span>동화가든 본점 · 매주 수요일 휴무</p>
+    <div class="hero-tags">
+      <span class="hero-tag">댓글 키워드 <b>'강릉01'</b></span>
+      <span class="hero-tag" id="utmBadge" hidden></span>
+    </div>
+  </header>
+
+  <!-- ① 맛집 -->
+  <section class="block" id="food">
+    <h2><span class="num">01</span> 맛집</h2>
+    <article class="card">
+      <div class="card-top">
+        <h3>동화가든 본점</h3>
+        <span class="badge warn">매주 수요일 휴무</span>
+      </div>
+      <p class="addr">강원 강릉시 초당순두부길77번길 15</p>
+      <ul class="meta">
+        <li>구글 평점 3.9 · 리뷰 7,001건 <span class="stamp" data-verified>2026-12-29 조회 기준</span></li>
+        <li>영업시간: 월·화·목~일 07:00~16:00, 17:00~19:00</li>
+        <li>브레이크타임 16:00~17:00</li>
+      </ul>
+      <p class="notice-line">대표 메뉴는 매장 오픈 시간과 주문 가능 시간이 다를 수 있습니다. 방문 전 매장 공지를 확인해 주세요.</p>
+      <a class="btn" data-slot="donghwa" href="http://place.map.kakao.com/7846414" target="_blank" rel="noopener">
+        <span class="btn-label" data-default="카카오맵 지도 보기">카카오맵 지도 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <!-- ② 숙소 -->
+  <section class="block" id="stay">
+    <h2><span class="num">02</span> 숙소 <small>동화가든 본점 기준</small></h2>
+    <p class="aff-note">※ 일부 링크는 제휴 수수료를 제공받습니다. 아래 숙소·밀키트 버튼은 제휴 링크로 연결될 수 있습니다.</p>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>세인트존스호텔</h3>
+        <span class="badge">약 도보 15분</span>
+      </div>
+      <p class="addr">강릉시 창해로 307</p>
+      <ul class="meta">
+        <li>동화가든 본점에서 약 도보 15분 (1.0km)</li>
+        <li>걸어서 다니는 도보권 숙소</li>
+      </ul>
+      <a class="btn" data-slot="stjohn" href="http://place.map.kakao.com/1613530490" target="_blank" rel="noopener">
+        <span class="btn-label" data-default="지도·정보 보기" data-partner="예약 링크 열기">지도·정보 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>스카이베이호텔 경포</h3>
+        <span class="badge">약 차량 4분 · 5성</span>
+      </div>
+      <p class="addr">강릉시 해안로 476</p>
+      <ul class="meta">
+        <li>동화가든 본점에서 약 차량 4분 (1.9km)</li>
+        <li>5성 오션뷰 (해당 객실 한정) · 구글 4.1 · 리뷰 5,131건 <span class="stamp" data-verified>2026-12-29 조회 기준</span></li>
+        <li>1박 참고가: 평일 14만 원대~ / 연말 성수기 32~35만 원대</li>
+        <li>객실·날짜·조식·세금 별도 기준</li>
+      </ul>
+      <a class="btn" data-slot="skybay" href="http://place.map.kakao.com/27507368" target="_blank" rel="noopener">
+        <span class="btn-label" data-default="지도·정보 보기" data-partner="예약 링크 열기">지도·정보 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <!-- ③ 집에서 -->
+  <section class="block" id="kit">
+    <h2><span class="num">03</span> 강릉까지 못 가면, 집에서 한 냄비</h2>
+    <p class="aff-note">※ 일부 링크는 제휴 수수료를 제공받습니다.</p>
+    <p class="notice-box"><strong>※ 별개 상품 안내</strong> — 아래 밀키트 2종은 <strong>동화가든 공식 제품이 아닌 별개의 상품</strong>입니다. 소개한 식당과 별개의 제품입니다.</p>
+
+    <article class="card plain">
+      <h3>곰곰 강릉식 짬뽕 순두부 찌개 밀키트 860g</h3>
+      <p class="price">참고가 <strong>12,980원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
+      <a class="btn gold" data-slot="kit_gomgom" href="#" target="_blank" rel="noopener sponsored">
+        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="제휴 링크 열기">쿠팡에서 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+
+    <article class="card plain">
+      <h3>MYCHEF 이비가 짬뽕 순두부 밀키트 2인분</h3>
+      <p class="price">참고가 <strong>11,320원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
+      <a class="btn gold" data-slot="kit_mychef" href="#" target="_blank" rel="noopener sponsored">
+        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="제휴 링크 열기">쿠팡에서 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <!-- ④ 1박 2일 추천 일정 -->
+  <section class="block" id="itinerary">
+    <h2><span class="num">04</span> 1박 2일 추천 일정 <small>동화가든 본점 기준</small></h2>
+    <div class="card itinerary">
+      <div class="day-head">1일차</div>
+      <ol class="timeline">
+        <li><span class="time">도착</span><span class="what">강릉 도착</span></li>
+        <li><span class="time">점심</span><span class="what">동화가든 본점 · 짬뽕순두부<small>매주 수요일 휴무 · 브레이크타임 16:00~17:00</small></span></li>
+        <li><span class="time">15:30</span><span class="what">호텔 체크인<small>세인트존스호텔 또는 스카이베이호텔 경포</small></span></li>
+        <li><span class="time">오후</span><span class="what">해변 산책</span></li>
+        <li><span class="time">저녁</span><span class="what">강릉 저녁 식사</span></li>
+      </ol>
+      <div class="day-head">2일차</div>
+      <ol class="timeline">
+        <li><span class="time">아침</span><span class="what">아침 바다</span></li>
+        <li><span class="time">11:00</span><span class="what">체크아웃</span></li>
+        <li><span class="time">오전</span><span class="what">카페 · 기념품</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ⑤ 광고·제작 문의 -->
+  <section class="block" id="contact">
+    <h2><span class="num">05</span> 광고 · 제작 문의</h2>
+    <div class="card">
+      <p class="contact-copy">강릉 지역 업체의 광고·숙소·식당 소개와 카드뉴스 제작 문의를 받습니다.</p>
+      <a class="btn gold" id="adInquiry" data-slot="ad_inquiry" href="mailto:kyotei22@gmail.com">
+        <span class="btn-label">📩 지역업체 광고·제작 문의</span><span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 관리자 모드 -->
+  <section class="admin" id="admin" hidden>
+    <div class="admin-head">
+      <h2>관리자 모드</h2>
+      <span class="admin-tag">?admin</span>
+    </div>
+
+    <div class="admin-card">
+      <h3>연결 상태</h3>
+      <dl class="status-grid" id="statusGrid"></dl>
+      <p class="hint">방문자에게는 <code>links.json</code> 내용이 그대로 적용됩니다. 이 브라우저에 저장되는 것은 <strong>미리보기 클릭 수</strong>뿐입니다.</p>
+    </div>
+
+    <div class="admin-card">
+      <h3>미리보기 클릭 집계 <span class="tag-inline">이 브라우저에서만</span></h3>
+      <p class="hint">실제 방문자 클릭은 GA4 이벤트 <code>hub_click</code> (slot · utm_source · utm_content)으로 집계됩니다.</p>
+      <div id="clickReport"></div>
+    </div>
+
+    <div class="admin-card">
+      <h3>links.json 편집(초안)</h3>
+      <p class="hint">아래 내용을 고친 뒤 <strong>links.json 복사</strong>를 누르고, 실제 <code>hub/links.json</code> 파일에 붙여넣어 재배포하세요. 이 화면의 수정은 브라우저에 저장되지 않습니다.</p>
+      <textarea id="linksJson" class="json-area" spellcheck="false" aria-label="links.json 편집 초안"></textarea>
+      <div class="json-row">
+        <span class="status" id="jsonStatus">JSON 정상</span>
+        <button class="btn gold small" id="copyLinksJson" type="button">links.json 복사</button>
+      </div>
+    </div>
+
+    <div class="admin-card">
+      <h3>미리보기 클릭 초기화</h3>
+      <p class="hint">이 브라우저의 미리보기 클릭 수만 지웁니다. links.json과 GA4 집계는 그대로입니다.</p>
+      <button class="btn danger" id="resetClicks" type="button">미리보기 클릭 초기화</button>
+      <details>
+        <summary>저장된 미리보기 JSON 보기</summary>
+        <pre id="jsonView"></pre>
+      </details>
+    </div>
+  </section>
+
+  <!-- 고지 -->
+  <footer class="foot">
+    <p>이 페이지의 사진은 실제 방문 사진이 아닌 <strong>AI 연출 이미지</strong>입니다.</p>
+    <p>일부 링크는 <strong>제휴 수수료</strong>를 제공받습니다. 가격·평점·영업시간은 <span data-verified>2026-12-29 조회 기준</span>이며 방문·구매 전에 꼭 확인해 주세요.</p>
+    <p>소개한 밀키트 2종은 동화가든 공식 제품이 아닌 별개의 상품입니다. 동화가든 본점은 매주 수요일 휴무이며, 대표 메뉴는 매장 오픈 시간과 주문 가능 시간이 다를 수 있습니다.</p>
+    <p class="tiny">강릉 1박 2일 · 짬뽕순두부 링크 허브 · 댓글 키워드 '강릉01'</p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  "use strict";
+
+  var PREVIEW_KEY = "gg_ep01_hub_v2_preview_clicks";   // 미리보기/테스트 클릭 수 전용 (links.json 링크는 저장하지 않음)
+  var UTM_KEY = "gg_ep01_hub_v2_utm";                   // sessionStorage: 유입 경로 기억
+
+  var SLOT_IDS = ["donghwa", "stjohn", "skybay", "kit_gomgom", "kit_mychef", "ad_inquiry"];
+  var LINK_SLOT_IDS = ["donghwa", "stjohn", "skybay", "kit_gomgom", "kit_mychef"];
+  var PARTNER_SLOT_IDS = ["stjohn", "skybay", "kit_gomgom", "kit_mychef"];
+
+  var URL_COUPANG_GOMGOM = "https://www.coupang.com/np/search?q=%EA%B3%B0%EA%B3%B0%20%EA%B0%95%EB%A6%89%EC%8B%9D%20%EC%A7%AC%EB%BD%95%20%EC%88%9C%EB%91%90%EB%B6%80%20%EC%B0%8C%EA%B0%9C%20%EB%B0%80%ED%82%A4%ED%8A%B8%20860g";
+  var URL_COUPANG_MYCHEF = "https://www.coupang.com/np/search?q=MYCHEF%20%EC%9D%B4%EB%B9%84%EA%B0%80%20%EC%A7%AC%EB%BD%95%20%EC%88%9C%EB%91%90%EB%B6%80%20%EB%B0%80%ED%82%A4%ED%8A%B8%202%EC%9D%B8%EB%B6%84";
+
+  var SLOT_META = {
+    donghwa:    { label:"동화가든 본점 · 카카오맵",              def:"http://place.map.kakao.com/7846414" },
+    stjohn:     { label:"세인트존스호텔",                        def:"http://place.map.kakao.com/1613530490" },
+    skybay:     { label:"스카이베이호텔 경포",                    def:"http://place.map.kakao.com/27507368" },
+    kit_gomgom: { label:"곰곰 강릉식 짬뽕 순두부 찌개 밀키트 860g", def:URL_COUPANG_GOMGOM },
+    kit_mychef: { label:"MYCHEF 이비가 짬뽕 순두부 밀키트 2인분",  def:URL_COUPANG_MYCHEF },
+    ad_inquiry: { label:"📩 지역업체 광고·제작 문의",              def:"" }
+  };
+
+  function defaultData(){
+    return {
+      episode: "ep01-gangneung",
+      verifiedAt: "2026-12-29",
+      affiliateActive: false,
+      ga4MeasurementId: "",
+      contactEmail: "kyotei22@gmail.com",
+      slots: {
+        donghwa:    { url:"http://place.map.kakao.com/7846414", affiliate:false, label:"카카오맵 지도 보기" },
+        stjohn:     { url:"http://place.map.kakao.com/1613530490", affiliate:false, label:"지도·정보 보기", partnerLabel:"예약 링크 열기" },
+        skybay:     { url:"http://place.map.kakao.com/27507368", affiliate:false, label:"지도·정보 보기", partnerLabel:"예약 링크 열기" },
+        kit_gomgom: { url:URL_COUPANG_GOMGOM, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"제휴 링크 열기" },
+        kit_mychef: { url:URL_COUPANG_MYCHEF, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"제휴 링크 열기" }
+      }
+    };
+  }
+
+  function validUrl(u){
+    if(typeof u !== "string") return false;
+    u = u.trim();
+    if(!u || u.length > 2000) return false;
+    if(/\s/.test(u)) return false;
+    return /^https?:\/\/[^\s]+$/i.test(u);
+  }
+  function cleanStr(v, max){
+    return typeof v === "string" ? v.trim().slice(0, max || 200) : "";
+  }
+  function normalizeData(j){
+    var d = defaultData();
+    if(!j || typeof j !== "object") return d;
+    var v = cleanStr(j.verifiedAt, 20);
+    if(/^\d{4}-\d{2}-\d{2}$/.test(v)) d.verifiedAt = v;
+    d.affiliateActive = (j.affiliateActive === true);
+    var g = cleanStr(j.ga4MeasurementId, 30);
+    if(/^G-[A-Za-z0-9]{4,20}$/.test(g)) d.ga4MeasurementId = g;
+    var em = cleanStr(j.contactEmail, 120);
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) d.contactEmail = em;
+    if(j.slots && typeof j.slots === "object"){
+      LINK_SLOT_IDS.forEach(function(id){
+        var s = j.slots[id];
+        if(!s || typeof s !== "object") return;
+        if(validUrl(s.url)) d.slots[id].url = s.url.trim();
+        d.slots[id].affiliate = (s.affiliate === true);
+        var lb = cleanStr(s.label, 40); if(lb) d.slots[id].label = lb;
+        var pl = cleanStr(s.partnerLabel, 40); if(pl) d.slots[id].partnerLabel = pl;
+      });
+    }
+    return d;
+  }
+
+  function exportData(){
+    var out = {
+      episode: data.episode || "ep01-gangneung",
+      verifiedAt: data.verifiedAt,
+      affiliateActive: data.affiliateActive,
+      ga4MeasurementId: data.ga4MeasurementId,
+      contactEmail: data.contactEmail,
+      slots: {}
+    };
+    LINK_SLOT_IDS.forEach(function(id){
+      var s = data.slots[id];
+      var o = { url: s.url, affiliate: s.affiliate === true, label: s.label };
+      if(s.partnerLabel) o.partnerLabel = s.partnerLabel;
+      out.slots[id] = o;
+    });
+    return out;
+  }
+
+  function loadPreview(){
+    var s = { clicks:{} };
+    try{
+      var raw = localStorage.getItem(PREVIEW_KEY);
+      if(raw){
+        var p = JSON.parse(raw);
+        if(p && typeof p === "object" && p.clicks && typeof p.clicks === "object") s.clicks = p.clicks;
+      }
+    }catch(e){}
+    return s;
+  }
+  function savePreview(){
+    try{
+      localStorage.setItem(PREVIEW_KEY, JSON.stringify({ clicks: previewState.clicks, updatedAt: new Date().toISOString() }));
+    }catch(e){}
+  }
+
+  function captureUtm(){
+    var q = new URLSearchParams(location.search);
+    var s = { source:"", content:"" };
+    try{
+      var raw = sessionStorage.getItem(UTM_KEY);
+      if(raw){
+        var p = JSON.parse(raw);
+        if(p && typeof p === "object"){ s.source = cleanStr(p.source, 40); s.content = cleanStr(p.content, 40); }
+      }
+    }catch(e){}
+    if(q.has("utm_source")) s.source = cleanStr(q.get("utm_source"), 40);
+    if(q.has("utm_content")) s.content = cleanStr(q.get("utm_content"), 40);
+    try{ sessionStorage.setItem(UTM_KEY, JSON.stringify(s)); }catch(e){}
+    return { source: s.source || "direct", content: s.content || "", hasSource: !!s.source, hasContent: !!s.content };
+  }
+
+  var previewState = loadPreview();
+  var adminOn = new URLSearchParams(location.search).has("admin");
+  var utm = captureUtm();
+  var data = defaultData();
+  var linkSource = "fallback";   // "links.json" | "fallback"
+  var gaLoaded = false;
+  var adminBuilt = false;
+  var els = {};
+
+  /* ── GA4 (links.json의 ga4MeasurementId가 있을 때만 동적 로드) ── */
+  function initGA(){
+    var id = data.ga4MeasurementId;
+    if(!id) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", id, { transport_type: "beacon" });
+    var sc = document.createElement("script");
+    sc.async = true;
+    sc.setAttribute("data-ga4", "1");
+    sc.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+    document.head.appendChild(sc);
+    gaLoaded = true;
+  }
+
+  function trackClick(slotId, url){
+    if(!gaLoaded || typeof window.gtag !== "function") return;
+    try{
+      window.gtag("event", "hub_click", {
+        slot: slotId,
+        utm_source: utm.source,
+        utm_content: utm.content,
+        link_url: url || "",
+        page_location: location.href,
+        page_title: document.title
+      });
+    }catch(e){}
+  }
+
+  /* ── 버튼 href·라벨을 links.json 내용에 맞춤 ── */
+  function applyLinks(){
+    var btns = document.querySelectorAll("a.btn[data-slot]");
+    for(var i=0;i<btns.length;i++){
+      var a = btns[i];
+      var id = a.getAttribute("data-slot");
+      if(id === "ad_inquiry"){
+        a.setAttribute("href", "mailto:" + data.contactEmail + "?subject=" +
+          encodeURIComponent("[강릉 1호] 지역업체 광고·제작 문의"));
+        continue;
+      }
+      var meta = SLOT_META[id];
+      if(!meta) continue;
+      var slot = data.slots[id] || {};
+      var url = validUrl(slot.url) ? slot.url.trim() : meta.def;
+      a.setAttribute("href", url);
+      var lbl = a.querySelector(".btn-label");
+      if(lbl){
+        var fallbackLabel = lbl.getAttribute("data-default") || lbl.textContent;
+        var txt = (slot.affiliate && slot.partnerLabel) ? slot.partnerLabel : (slot.label || fallbackLabel);
+        lbl.textContent = txt;
+      }
+      a.classList.toggle("is-partner", slot.affiliate === true);
+      a.setAttribute("rel", slot.affiliate ? "noopener sponsored" : "noopener");
+    }
+    var stamps = document.querySelectorAll("[data-verified]");
+    for(var k=0;k<stamps.length;k++){
+      stamps[k].textContent = data.verifiedAt + " 조회 기준";
+    }
+  }
+
+  /* ── 클릭: 미리보기 카운트(localStorage) + GA4 이벤트 ── */
+  function bindClicks(){
+    var btns = document.querySelectorAll("a.btn[data-slot]");
+    for(var i=0;i<btns.length;i++){
+      (function(a){
+        a.addEventListener("click", function(){
+          var id = a.getAttribute("data-slot");
+          var n = previewState.clicks[id];
+          previewState.clicks[id] = (typeof n === "number" ? n : 0) + 1;
+          savePreview();
+          trackClick(id, a.getAttribute("href"));
+          if(adminOn) renderAdmin();
+        });
+      })(btns[i]);
+    }
+  }
+
+  /* ── links.json 로드 ── */
+  function loadLinks(){
+    return fetch("./links.json", { cache: "no-store" })
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        data = normalizeData(j);
+        linkSource = "links.json";
+        document.documentElement.setAttribute("data-links-source", "links.json");
+      })
+      .catch(function(){
+        linkSource = "fallback";
+        document.documentElement.setAttribute("data-links-source", "fallback");
+      });
+  }
+
+  /* ── 관리자 화면 ── */
+  function partnerReady(){
+    if(!data.affiliateActive) return false;
+    for(var i=0;i<PARTNER_SLOT_IDS.length;i++){
+      var s = data.slots[PARTNER_SLOT_IDS[i]];
+      if(!s || s.affiliate !== true || !validUrl(s.url)) return false;
+    }
+    return true;
+  }
+  function partnerCount(){
+    var n = 0;
+    for(var i=0;i<PARTNER_SLOT_IDS.length;i++){
+      var s = data.slots[PARTNER_SLOT_IDS[i]];
+      if(s && s.affiliate === true && validUrl(s.url)) n++;
+    }
+    return n;
+  }
+
+  function fmtUtm(){
+    if(!utm.hasSource && !utm.hasContent) return "유입: 직접 방문 (utm_source 없음)";
+    return "유입: utm_source=" + utm.source + " · utm_content=" + (utm.content || "(없음)");
+  }
+
+  function buildAdmin(){
+    if(!adminOn) return;
+    document.getElementById("admin").hidden = false;
+    var badge = document.getElementById("utmBadge");
+    badge.hidden = false;
+
+    // 연결 상태
+    var grid = document.getElementById("statusGrid");
+    grid.innerHTML = "";
+    function addRow(k, v){
+      var dt = document.createElement("dt"); dt.textContent = k;
+      var dd = document.createElement("dd"); dd.textContent = v;
+      grid.appendChild(dt); grid.appendChild(dd);
+    }
+    addRow("링크 데이터", linkSource === "links.json" ? "links.json 로드됨" : "links.json 없음 → 기본값 사용");
+    addRow("기준일", data.verifiedAt + " 조회 기준");
+    addRow("제휴 상태", data.affiliateActive ? "활성 (affiliateActive: true)" : "체험 상태 (affiliateActive: false)");
+    addRow("제휴 링크", partnerCount() + " / " + PARTNER_SLOT_IDS.length + " 등록");
+    addRow("GA4", data.ga4MeasurementId ? ("연결됨 · " + data.ga4MeasurementId) : "미설정 (ga4MeasurementId 비어 있음)");
+    addRow("유입 경로", fmtUtm().replace(/^유입: /, ""));
+
+    // 클릭 리포트
+    var rep = document.getElementById("clickReport");
+    rep.innerHTML = "";
+    var totalRow = document.createElement("div");
+    totalRow.className = "admin-row total";
+    totalRow.innerHTML = '<span class="lbl">전체 미리보기 클릭</span><span class="cnt" id="totalClicks">0</span>';
+    rep.appendChild(totalRow);
+
+    SLOT_IDS.forEach(function(id){
+      var meta = SLOT_META[id];
+      var row = document.createElement("div");
+      row.className = "admin-row";
+      var l = document.createElement("span"); l.className = "lbl"; l.textContent = meta.label;
+      var c = document.createElement("span"); c.className = "cnt"; c.textContent = "0회";
+      row.appendChild(l); row.appendChild(c);
+      rep.appendChild(row);
+      var bar = document.createElement("div"); bar.className = "bar";
+      var fill = document.createElement("i"); bar.appendChild(fill);
+      rep.appendChild(bar);
+      els[id] = { cnt:c, fill:fill };
+    });
+
+    // links.json 편집(초안)
+    var ta = document.getElementById("linksJson");
+    ta.value = JSON.stringify(exportData(), null, 2);
+    ta.addEventListener("input", function(){
+      var st = document.getElementById("jsonStatus");
+      try{
+        var p = JSON.parse(ta.value);
+        if(!p || typeof p !== "object") throw new Error("JSON 객체가 아닙니다");
+        st.className = "status ok";
+        st.textContent = "JSON 정상 — 복사해서 links.json에 붙여넣으세요";
+      }catch(e){
+        st.className = "status err";
+        st.textContent = "JSON 오류: " + e.message;
+      }
+    });
+    document.getElementById("copyLinksJson").onclick = function(){
+      var st = document.getElementById("jsonStatus");
+      var done = function(ok){
+        st.className = "status " + (ok ? "ok" : "err");
+        st.textContent = ok ? "복사됨 — hub/links.json에 붙여넣고 재배포하세요" : "복사 실패 — 직접 선택해 복사해 주세요";
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(ta.value).then(function(){ done(true); }, function(){
+          try{ ta.focus(); ta.select(); done(document.execCommand("copy")); }catch(e){ done(false); }
+        });
+      }else{
+        try{ ta.focus(); ta.select(); done(document.execCommand("copy")); }catch(e){ done(false); }
+      }
+    };
+
+    document.getElementById("resetClicks").onclick = function(){
+      if(!window.confirm("이 브라우저의 미리보기 클릭 수를 초기화할까요?")) return;
+      previewState = { clicks:{} };
+      try{ localStorage.removeItem(PREVIEW_KEY); }catch(e){}
+      renderAdmin();
+    };
+
+    adminBuilt = true;
+    renderAdmin();
+  }
+
+  function renderAdmin(){
+    if(!adminOn) return;
+    // 체험 상태 경고 배너
+    var warn = document.getElementById("adminWarning");
+    if(!partnerReady()){
+      warn.hidden = false;
+      document.getElementById("adminWarningMeta").textContent =
+        "affiliateActive: " + (data.affiliateActive ? "true" : "false") +
+        " · 제휴 링크 " + partnerCount() + "/" + PARTNER_SLOT_IDS.length + " 등록" +
+        " · GA4 " + (data.ga4MeasurementId || "미설정") +
+        " · 링크 데이터: " + (linkSource === "links.json" ? "links.json" : "기본값");
+    }else{
+      warn.hidden = true;
+    }
+    var badge = document.getElementById("utmBadge");
+    badge.hidden = false;
+    badge.textContent = fmtUtm();
+    badge.setAttribute("data-utm-source", utm.source);
+    badge.setAttribute("data-utm-content", utm.content);
+
+    if(!adminBuilt) return;
+
+    var tc = document.getElementById("totalClicks");
+    var total = 0;
+    for(var k in previewState.clicks){ if(typeof previewState.clicks[k] === "number") total += previewState.clicks[k]; }
+    if(tc) tc.textContent = total;
+
+    var max = 1;
+    SLOT_IDS.forEach(function(id){ var v = previewState.clicks[id] || 0; if(v > max) max = v; });
+    SLOT_IDS.forEach(function(id){
+      var e = els[id]; if(!e) return;
+      var v = (typeof previewState.clicks[id] === "number") ? previewState.clicks[id] : 0;
+      e.cnt.textContent = v + "회";
+      e.fill.style.width = Math.round((v / max) * 100) + "%";
+    });
+    renderPreviewJson();
+  }
+
+  function renderPreviewJson(){
+    var pre = document.getElementById("jsonView");
+    if(pre) pre.textContent = JSON.stringify(previewState, null, 2);
+  }
+
+  /* ── 초기화 ── */
+  applyLinks();
+  bindClicks();
+
+  loadLinks().then(function(){
+    applyLinks();
+    initGA();
+    if(adminOn) buildAdmin();
+  });
+})();
+</script>
+</body>
+</html>

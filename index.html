@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12283a">
+<link rel="icon" href="data:,">
+<meta name="description" content="지역별 여행 코스 링크 모음 — 강릉 01 짬뽕순두부 1박 2일 코스의 맛집·숙소·밀키트 링크를 한 페이지에 정리했습니다.">
+<title>여행 코스 링크 허브 · TRIP PICK</title>
+<style>
+  :root{
+    --cream:#f7f1e5; --cream-2:#fffaf0; --ink:#1d2730; --sub:#5c6771;
+    --navy:#12283a; --navy-2:#1e4058; --espresso:#2b1c11; --gold:#c3924a; --gold-2:#e0b878;
+    --line:rgba(43,28,17,.10);
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--cream); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-.01em;
+    word-break:keep-all;
+    padding-bottom:32px;
+  }
+  .wrap{max-width:480px; margin:0 auto; padding:0 16px}
+
+  /* ── 히어로 ── */
+  .hero{
+    margin:0 -16px 18px; padding:26px 20px 24px;
+    background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 62%,#24506b 100%);
+    color:var(--cream); border-radius:0 0 26px 26px;
+    position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:""; position:absolute; right:-40px; top:-40px; width:180px; height:180px;
+    border-radius:50%; background:radial-gradient(circle,rgba(224,184,120,.28),rgba(224,184,120,0) 70%);
+  }
+  .kicker{
+    display:flex; align-items:center; gap:10px;
+    font-size:12px; letter-spacing:.22em; color:var(--gold-2); font-weight:600;
+  }
+  .kicker::before{content:""; width:26px; height:2px; background:var(--gold-2); border-radius:2px}
+  .hero h1{
+    margin:12px 0 0; font-size:27px; line-height:1.34; font-weight:700; letter-spacing:-.02em;
+    font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",Georgia,serif;
+  }
+  .hero-sub{
+    margin:14px 0 0; display:inline-flex; align-items:center; gap:8px;
+    padding:7px 14px; border-radius:999px; border:1px solid rgba(224,184,120,.55);
+    background:rgba(10,20,30,.35); font-size:13.5px; color:#f4ead6;
+  }
+  .hero-sub .dot{width:6px; height:6px; border-radius:50%; background:var(--gold-2); display:inline-block}
+
+  /* ── 섹션 ── */
+  .block{margin:22px 0 0}
+  .block > h2{
+    display:flex; align-items:center; gap:8px; margin:0 0 10px;
+    font-size:15px; font-weight:700; color:var(--navy); letter-spacing:.02em;
+  }
+  .block > h2 .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:26px; height:22px; padding:0 6px; border-radius:6px;
+    background:var(--gold); color:#fff; font-size:12px; font-weight:700; letter-spacing:.02em;
+  }
+  .block > h2 small{font-weight:500; color:var(--sub); font-size:12px; letter-spacing:0}
+
+  .card{
+    background:var(--cream-2); border:1px solid var(--line); border-radius:18px;
+    padding:16px 16px 14px; margin:0 0 10px;
+    box-shadow:0 4px 14px rgba(43,28,17,.06);
+  }
+  .card-top{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+  .card h3{margin:0; font-size:17.5px; font-weight:700; letter-spacing:-.02em; line-height:1.35}
+  .badge{
+    flex:none; display:inline-flex; align-items:center; gap:5px;
+    padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700;
+    background:rgba(18,40,58,.07); color:var(--navy); white-space:nowrap;
+  }
+  .region{margin:8px 0 0; font-size:13px; color:var(--gold); font-weight:700; letter-spacing:.02em}
+  .addr{margin:6px 0 0; font-size:13.5px; color:var(--sub)}
+  .meta{margin:8px 0 0; padding:0; list-style:none; font-size:13.5px; color:#3d4852}
+  .meta li{position:relative; padding-left:11px; margin:3px 0}
+  .meta li::before{content:""; position:absolute; left:0; top:.62em; width:4px; height:4px; border-radius:50%; background:var(--gold)}
+  .stamp{display:inline-block; font-size:11.5px; color:#6e7880; letter-spacing:-.01em}
+  .contact-copy{margin:0 0 2px; font-size:13.5px; color:#3d4852; line-height:1.6}
+
+  /* ── 버튼 ── */
+  .btn{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    margin-top:12px; min-height:52px; padding:0 18px;
+    border-radius:14px; background:var(--navy); color:#fbf5e8;
+    font-size:15.5px; font-weight:700; text-decoration:none; letter-spacing:-.01em;
+    box-shadow:0 3px 0 rgba(9,20,30,.9);
+    transition:transform .06s ease, background .15s ease;
+  }
+  .btn:active{transform:translateY(2px); box-shadow:0 1px 0 rgba(9,20,30,.9)}
+  .btn .arrow{font-weight:400; font-size:18px; color:var(--gold-2)}
+  .btn.gold{background:linear-gradient(180deg,#d7a55a,#b9813a); color:#241707; box-shadow:0 3px 0 #8a5e28}
+  .btn.gold .arrow{color:#241707}
+  a.btn:focus-visible{outline:3px solid var(--gold-2); outline-offset:2px}
+
+  /* ── 푸터 고지 ── */
+  .foot{
+    margin:26px 0 0; padding:16px 16px 18px; border-radius:16px;
+    background:rgba(43,28,17,.045); color:#4c5761; font-size:12.5px; line-height:1.65;
+  }
+  .foot p{margin:0 0 6px}
+  .foot p:last-child{margin-bottom:0}
+  .foot strong{color:var(--espresso)}
+  .foot .tiny{color:#8a8f94; font-size:11.5px; letter-spacing:.04em; margin-top:10px}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <div class="kicker">TRIP PICK · TRAVEL LINKS</div>
+    <h1>여행 코스 링크,<br>한 페이지에</h1>
+    <p class="hero-sub"><span class="dot"></span>지역별 코스 카드가 계속 추가됩니다</p>
+  </header>
+
+  <!-- 여행 코스 목록 -->
+  <section class="block" id="courses">
+    <h2><span class="num">01</span> 여행 코스 <small>현재 1개 코스</small></h2>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>강릉 01 · 짬뽕순두부 1박 2일</h3>
+        <span class="badge">1박 2일</span>
+      </div>
+      <p class="region">강원 · 강릉</p>
+      <p class="addr">동화가든 본점 · 세인트존스호텔 · 스카이베이호텔 경포 · 짬뽕순두부 밀키트</p>
+      <ul class="meta">
+        <li>맛집 1곳 · 숙소 2곳 · 밀키트 2종을 한 페이지에</li>
+        <li>댓글 키워드 <strong>'강릉01'</strong></li>
+        <li><span class="stamp">2026-12-29 조회 기준</span></li>
+      </ul>
+      <a class="btn" href="./gangneung01/">
+        <span class="btn-label">강릉 01 링크 모음 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <!-- 광고·제작 문의 -->
+  <section class="block" id="contact">
+    <h2><span class="num">02</span> 광고 · 제작 문의</h2>
+    <div class="card">
+      <p class="contact-copy">지역 업체의 광고·숙소·식당 소개와 카드뉴스 제작 문의를 받습니다.</p>
+      <a class="btn gold" id="adInquiry" href="mailto:kyotei22@gmail.com?subject=%5B%EC%97%AC%ED%96%89%20%EC%BD%94%EC%8A%A4%20%EB%A7%81%ED%81%AC%20%ED%97%88%EB%B8%8C%5D%20%EA%B4%91%EA%B3%A0%C2%B7%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">
+        <span class="btn-label">📩 광고·제작 문의</span><span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 고지 -->
+  <footer class="foot">
+    <p>각 코스 페이지의 일부 링크는 <strong>제휴 수수료</strong>를 제공받습니다.</p>
+    <p>가격·평점·영업시간은 코스 페이지에 표시된 조회 기준일 기준이며 방문·구매 전에 꼭 확인해 주세요.</p>
+    <p>코스 페이지의 사진은 실제 방문 사진이 아닌 <strong>AI 연출 이미지</strong>입니다.</p>
+    <p class="tiny">TRIP PICK · 여행 코스 링크 허브</p>
+  </footer>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "episode": "ep01-gangneung",
+  "verifiedAt": "2026-12-29",
+  "affiliateActive": false,
+  "ga4MeasurementId": "",
+  "contactEmail": "kyotei22@gmail.com",
+  "slots": {
+    "donghwa": {
+      "url": "http://place.map.kakao.com/7846414",
+      "affiliate": false,
+      "label": "카카오맵 지도 보기"
+    },
+    "stjohn": {
+      "url": "http://place.map.kakao.com/1613530490",
+      "affiliate": false,
+      "label": "지도·정보 보기",
+      "partnerLabel": "예약 링크 열기"
+    },
+    "skybay": {
+      "url": "http://place.map.kakao.com/27507368",
+      "affiliate": false,
+      "label": "지도·정보 보기",
+      "partnerLabel": "예약 링크 열기"
+    },
+    "kit_gomgom": {
+      "url": "https://www.coupang.com/np/search?q=%EA%B3%B0%EA%B3%B0%20%EA%B0%95%EB%A6%89%EC%8B%9D%20%EC%A7%AC%EB%BD%95%20%EC%88%9C%EB%91%90%EB%B6%80%20%EC%B0%8C%EA%B0%9C%20%EB%B0%80%ED%82%A4%ED%8A%B8%20860g",
+      "affiliate": false,
+      "label": "쿠팡에서 보기",
+      "partnerLabel": "제휴 링크 열기"
+    },
+    "kit_mychef": {
+      "url": "https://www.coupang.com/np/search?q=MYCHEF%20%EC%9D%B4%EB%B9%84%EA%B0%80%20%EC%A7%AC%EB%BD%95%20%EC%88%9C%EB%91%90%EB%B6%80%20%EB%B0%80%ED%82%A4%ED%8A%B8%202%EC%9D%B8%EB%B6%84",
+      "affiliate": false,
+      "label": "쿠팡에서 보기",
+      "partnerLabel": "제휴 링크 열기"
+    }
+  }
+}
