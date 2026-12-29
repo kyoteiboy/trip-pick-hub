@@ -373,7 +373,7 @@
     </div>
   </section>
 
-  <!-- ⑤ 광고·제작 문의 -->
+  <!-- ⑤ 지역업체 광고·협업 문의 -->
   <section class="block" id="contact">
     <h2><span class="num">05</span> 지역업체 광고·협업 문의</h2>
     <div class="card">
@@ -449,14 +449,14 @@
   var PARTNER_SLOT_IDS = ["stjohn", "skybay", "kit_gomgom", "kit_mychef"];
 
   var URL_COUPANG_GOMGOM = "https://www.coupang.com/np/search?q=%ED%95%9C%EC%8B%9D%EA%B3%B3%EA%B0%84%20%EA%B0%95%EB%A6%89%EC%8B%9D%20%EC%A7%AC%EB%BD%95%20%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C%20830g";
-  var URL_COUPANG_MYCHEF = "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%EC%85%B0%ED%94%84%20%EB%B6%81%EC%B0%BD%EB%8F%99%20%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C%20%EB%B0%80%ED%82%A4%ED%8A%B8%202%EC%9D%B8%EB%B6%84%20620g";
+  var URL_COUPANG_SOYBEEF = "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%EC%85%B0%ED%94%84%20%EB%B6%81%EC%B0%BD%EB%8F%99%20%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C%20%EB%B0%80%ED%82%A4%ED%8A%B8%202%EC%9D%B8%EB%B6%84%20620g";
 
   var SLOT_META = {
     donghwa:    { label:"동화가든 본점 · 카카오맵",              def:"http://place.map.kakao.com/7846414" },
     stjohn:     { label:"세인트존스호텔",                        def:"http://place.map.kakao.com/1613530490" },
     skybay:     { label:"스카이베이호텔 경포",                    def:"http://place.map.kakao.com/27507368" },
     kit_gomgom: { label:"한식곳간 강릉식 짬뽕 순두부찌개 830g", def:URL_COUPANG_GOMGOM },
-    kit_mychef: { label:"마이셰프 북창동 소고기 순두부찌개 밀키트 2인분 620g", def:URL_COUPANG_MYCHEF },
+    kit_mychef: { label:"마이셰프 북창동 소고기 순두부찌개 밀키트 2인분 620g", def:URL_COUPANG_SOYBEEF },
     ad_inquiry: { label:"📩 지역업체 광고·협업 문의",              def:"" }
   };
 
@@ -472,7 +472,7 @@
         stjohn:     { url:"http://place.map.kakao.com/1613530490", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
         skybay:     { url:"http://place.map.kakao.com/27507368", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
         kit_gomgom: { url:URL_COUPANG_GOMGOM, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" },
-        kit_mychef: { url:URL_COUPANG_MYCHEF, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" }
+        kit_mychef: { url:URL_COUPANG_SOYBEEF, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" }
       }
     };
   }
