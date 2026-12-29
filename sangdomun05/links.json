@@ -1,0 +1,26 @@
+{
+  "episode": "ep05-sangdomun",
+  "verifiedAt": "2026-12-30",
+  "affiliateActive": false,
+  "ga4MeasurementId": "G-W44Z31K57D",
+  "contactEmail": "kyotei22@gmail.com",
+  "slots": {
+    "yetgoeul": {
+      "url": "http://place.map.kakao.com/24451703",
+      "affiliate": false,
+      "label": "카카오맵 지도 보기"
+    },
+    "nokon": {
+      "url": "https://maps.google.com/?cid=16540064744930315023",
+      "affiliate": false,
+      "label": "지도·정보 보기",
+      "partnerLabel": "객실 가격·예약 확인하기"
+    },
+    "sorano": {
+      "url": "http://place.map.kakao.com/27025531",
+      "affiliate": false,
+      "label": "지도·정보 보기",
+      "partnerLabel": "객실 가격·예약 확인하기"
+    }
+  }
+}

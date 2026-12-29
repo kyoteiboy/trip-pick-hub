@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12283a">
+<link rel="icon" href="data:,">
+<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 강릉 또 갔다면, 이번엔 사천항! 사천항주문진물회와 사천항 도보권·사천해변 차량권 숙소 2곳, 1박 2일 추천 일정을 한 페이지에 (2026-12-30 조회 기준)">
+<title>강릉 사천항 1박 2일 · 물회 링크 허브 · 한끼한밤</title>
+<style>
+  :root{
+    --cream:#f7f1e5; --cream-2:#fffaf0; --ink:#1d2730; --sub:#5c6771;
+    --navy:#12283a; --navy-2:#1e4058; --espresso:#2b1c11; --gold:#c3924a; --gold-2:#e0b878;
+    --line:rgba(43,28,17,.10); --warn-bg:#fdeceb; --warn:#b3261e;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background:var(--cream); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-.01em;
+    word-break:keep-all;
+    padding-bottom:32px;
+  }
+  .wrap{max-width:480px; margin:0 auto; padding:0 16px}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.92em; background:rgba(18,40,58,.07); padding:1px 4px; border-radius:4px}
+
+  /* ── 관리자 제휴 상태 3단계 배너 (0개 체험 / 1~3개 부분 수익화 / 4개 전체 수익화) ── */
+  .admin-banner{margin:12px 0 0; padding:12px 14px; border-radius:14px; font-size:13.5px; line-height:1.5}
+  .admin-banner[data-stage="trial"]{background:#fdeceb; border:2px solid #b3261e; color:#7a1a14}
+  .admin-banner[data-stage="partial"]{background:#fff6df; border:2px solid #c98a00; color:#6b4a00}
+  .admin-banner[hidden]{display:none}
+  .admin-banner .aw-title{margin:0; font-weight:800}
+  .admin-banner .aw-meta{margin:6px 0 0; font-size:12px; opacity:.82; font-weight:600}
+
+  /* ── 히어로 ── */
+  .hero{
+    margin:0 -16px 18px; padding:26px 20px 24px;
+    background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 62%,#24506b 100%);
+    color:var(--cream); border-radius:0 0 26px 26px;
+    position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:""; position:absolute; right:-40px; top:-40px; width:180px; height:180px;
+    border-radius:50%; background:radial-gradient(circle,rgba(224,184,120,.28),rgba(224,184,120,0) 70%);
+  }
+  .kicker{
+    display:flex; align-items:center; gap:10px;
+    font-size:12px; letter-spacing:.22em; color:var(--gold-2); font-weight:600;
+  }
+  .kicker::before{content:""; width:26px; height:2px; background:var(--gold-2); border-radius:2px}
+  .hero h1{
+    margin:12px 0 0; font-size:27px; line-height:1.34; font-weight:700; letter-spacing:-.02em;
+    font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",Georgia,serif;
+  }
+  .hero-sub{
+    margin:14px 0 0; display:inline-flex; align-items:center; gap:8px;
+    padding:7px 14px; border-radius:999px; border:1px solid rgba(224,184,120,.55);
+    background:rgba(10,20,30,.35); font-size:13.5px; color:#f4ead6;
+  }
+  .hero-sub .dot{width:6px; height:6px; border-radius:50%; background:var(--gold-2); display:inline-block}
+  .hero-tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; position:relative; z-index:1}
+  .hero-tag{
+    display:inline-flex; align-items:center; gap:5px; padding:4px 11px; border-radius:999px;
+    background:rgba(10,20,30,.38); border:1px solid rgba(224,184,120,.35);
+    font-size:12px; color:#f4ead6; line-height:1.4;
+  }
+  .hero-tag[hidden]{display:none}
+  .hero-tag b{color:var(--gold-2); font-weight:700}
+
+  /* ── 섹션 ── */
+  .block{margin:22px 0 0}
+  .block > h2{
+    display:flex; align-items:center; gap:8px; margin:0 0 10px;
+    font-size:15px; font-weight:700; color:var(--navy); letter-spacing:.02em;
+  }
+  .block > h2 .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:26px; height:22px; padding:0 6px; border-radius:6px;
+    background:var(--gold); color:#fff; font-size:12px; font-weight:700; letter-spacing:.02em;
+  }
+  .block > h2 small{font-weight:500; color:var(--sub); font-size:12px; letter-spacing:0}
+
+  .card{
+    background:var(--cream-2); border:1px solid var(--line); border-radius:18px;
+    padding:16px 16px 14px; margin:0 0 10px;
+    box-shadow:0 4px 14px rgba(43,28,17,.06);
+  }
+  .card-top{display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap}
+  .card h3{margin:0; font-size:17.5px; font-weight:700; letter-spacing:-.02em; line-height:1.35}
+  .card.plain h3{font-size:16px}
+  .badge{
+    flex:none; display:inline-flex; align-items:center; gap:5px;
+    padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700;
+    background:rgba(18,40,58,.07); color:var(--navy); white-space:nowrap;
+  }
+  .badge.warn{background:var(--warn-bg); color:var(--warn)}
+  .badge.warn::before{content:"!"; display:inline-flex; align-items:center; justify-content:center;
+    width:14px; height:14px; border-radius:50%; background:var(--warn); color:#fff; font-size:10px; line-height:1}
+  .addr{margin:8px 0 0; font-size:13.5px; color:var(--sub)}
+  .meta{margin:8px 0 0; padding:0; list-style:none; font-size:13.5px; color:#3d4852}
+  .meta li{position:relative; padding-left:11px; margin:3px 0}
+  .meta li::before{content:""; position:absolute; left:0; top:.62em; width:4px; height:4px; border-radius:50%; background:var(--gold)}
+  .price{margin:8px 0 0; font-size:13.5px; color:var(--sub)}
+  .price strong{color:var(--espresso); font-size:15px; font-weight:700}
+  .stamp{display:inline-block; font-size:11.5px; color:#6e7880; letter-spacing:-.01em}
+  .notice-line{margin:10px 0 0; font-size:12.5px; line-height:1.6; color:#4a5560}
+  .notice-box{
+    margin:0 0 10px; padding:10px 12px; border-radius:12px;
+    background:rgba(18,40,58,.06); border:1px dashed rgba(18,40,58,.25);
+    color:#2e3c47; font-size:12.5px; line-height:1.6;
+  }
+  .notice-box strong{color:var(--espresso)}
+  .aff-note{
+    margin:0 0 10px; padding:9px 12px; border-radius:12px;
+    background:rgba(195,146,74,.14); border:1px solid rgba(195,146,74,.5);
+    color:#5a3b14; font-size:12.5px; line-height:1.55; font-weight:700;
+  }
+  .aff-note[hidden]{display:none}
+  .aff-note.calm{
+    background:rgba(18,40,58,.05); border-color:rgba(18,40,58,.18);
+    color:#3d4852; font-weight:600;
+  }
+
+  /* ── 식사 예상 비용 ── */
+  .cost-box{
+    margin:10px 0 0; padding:11px 12px; border-radius:12px;
+    background:rgba(195,146,74,.12); border:1px solid rgba(195,146,74,.42);
+    font-size:13px; line-height:1.6; color:#3d3022;
+  }
+  .cost-box .cost-title{margin:0 0 4px; font-size:12.5px; font-weight:700; color:var(--navy); letter-spacing:.01em}
+  .cost-box .cost-main{margin:0; font-size:14px; font-weight:700; color:var(--espresso)}
+  .cost-box .cost-main b{color:#8a5a16}
+  .cost-box .cost-src{margin:4px 0 0; font-size:11.5px; color:#6b5a44; line-height:1.5}
+
+  /* ── 숙소 선택 이유 비교표 ── */
+  .cmp-wrap{margin:0 0 10px; background:var(--cream-2); border:1px solid var(--line); border-radius:18px; padding:14px 12px 12px; box-shadow:0 4px 14px rgba(43,28,17,.06)}
+  .cmp-wrap h3{margin:0 0 8px; font-size:14.5px; font-weight:700; color:var(--navy)}
+  .cmp-table{width:100%; border-collapse:collapse; table-layout:fixed; font-size:12px; line-height:1.45; word-break:keep-all}
+  .cmp-table th, .cmp-table td{padding:6px 5px; border-bottom:1px solid rgba(43,28,17,.08); vertical-align:top; text-align:left}
+  .cmp-table thead th{background:rgba(18,40,58,.06); color:var(--navy); font-weight:700; font-size:11.5px; border-bottom:1px solid rgba(18,40,58,.18)}
+  .cmp-table thead th:first-child{width:22%; border-radius:8px 0 0 0}
+  .cmp-table thead th:last-child{border-radius:0 8px 0 0}
+  .cmp-table tbody th{font-weight:700; color:#4a5560; font-size:11.5px; white-space:nowrap}
+  .cmp-table td b{color:var(--espresso)}
+  .cmp-table tr:last-child th, .cmp-table tr:last-child td{border-bottom:0}
+  .cmp-note{margin:8px 0 0; font-size:11.5px; line-height:1.55; color:#6e7880}
+
+  /* ── 버튼 ── */
+  .btn{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    margin-top:12px; min-height:52px; padding:0 18px;
+    border-radius:14px; background:var(--navy); color:#fbf5e8;
+    font-size:15.5px; font-weight:700; text-decoration:none; letter-spacing:-.01em;
+    box-shadow:0 3px 0 rgba(9,20,30,.9);
+    transition:transform .06s ease, background .15s ease;
+  }
+  .btn:active{transform:translateY(2px); box-shadow:0 1px 0 rgba(9,20,30,.9)}
+  .btn .arrow{font-weight:400; font-size:18px; color:var(--gold-2)}
+  .btn.is-partner{background:linear-gradient(180deg,#1e4058,#12283a)}
+  .btn.gold{background:linear-gradient(180deg,#d7a55a,#b9813a); color:#241707; box-shadow:0 3px 0 #8a5e28}
+  .btn.gold .arrow{color:#241707}
+  .btn.danger{background:#8e2b24; box-shadow:0 3px 0 #5f1b16; width:100%; margin-top:8px}
+  .btn.small{min-height:42px; margin-top:0; padding:0 14px; font-size:13px; flex:none; display:inline-flex; gap:8px; box-shadow:0 2px 0 #8a5e28}
+  a.btn:focus-visible, button.btn:focus-visible{outline:3px solid var(--gold-2); outline-offset:2px}
+
+  /* ── 1박 2일 일정 ── */
+  .itinerary{padding:14px 16px}
+  .day-head{display:inline-flex; padding:3px 10px; border-radius:999px; background:var(--navy); color:var(--gold-2); font-size:12px; font-weight:700; margin:8px 0 6px}
+  .day-head:first-child{margin-top:0}
+  .timeline{list-style:none; margin:0; padding:0}
+  .timeline li{display:flex; align-items:flex-start; gap:10px; padding:6px 0; border-bottom:1px solid rgba(43,28,17,.07); font-size:13.5px}
+  .timeline li:last-child{border-bottom:0}
+  .timeline .time{flex:none; width:52px; font-weight:700; color:var(--navy); font-variant-numeric:tabular-nums}
+  .timeline .what{flex:1; min-width:0; color:#2e3c47}
+  .timeline .what small{display:block; font-size:11.5px; color:var(--sub); margin-top:2px; line-height:1.45}
+
+  /* ── 문의 ── */
+  .contact-copy{margin:0 0 2px; font-size:13.5px; color:#3d4852; line-height:1.6}
+
+  /* ── 푸터 고지 ── */
+  .foot{
+    margin:26px 0 0; padding:16px 16px 18px; border-radius:16px;
+    background:rgba(43,28,17,.045); color:#4c5761; font-size:12.5px; line-height:1.65;
+  }
+  .foot p{margin:0 0 6px}
+  .foot p:last-child{margin-bottom:0}
+  .foot strong{color:var(--espresso)}
+  .foot .tiny{color:#8a8f94; font-size:11.5px; letter-spacing:.04em; margin-top:10px}
+  .foot .brand-foot{margin:14px 0 0; padding-top:12px; border-top:1px solid rgba(43,28,17,.12); color:var(--navy); font-size:13px; letter-spacing:.01em}
+  .foot .brand-foot strong{color:var(--navy); font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo",Georgia,serif; font-size:15px; letter-spacing:.02em}
+  .foot .brand-slogan{margin:2px 0 0; color:var(--gold); font-size:12px; font-weight:700; letter-spacing:.02em}
+
+  /* ── 관리자 모드 (?admin) ── */
+  .admin{margin:26px 0 0}
+  .admin[hidden]{display:none}
+  .admin-head{display:flex; align-items:center; justify-content:space-between; margin:0 0 10px}
+  .admin-head h2{margin:0; font-size:16px; color:var(--navy)}
+  .admin-tag{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12px;
+    background:var(--navy); color:var(--gold-2); padding:3px 8px; border-radius:6px}
+  .admin-card{background:#fff; border:1px dashed var(--gold); border-radius:16px; padding:14px; margin:0 0 10px}
+  .admin-card h3{margin:0 0 8px; font-size:14.5px; color:var(--navy)}
+  .hint{margin:0 0 10px; font-size:12px; color:var(--sub); line-height:1.55}
+  .admin-row{display:flex; align-items:center; justify-content:space-between; padding:7px 0;
+    border-bottom:1px solid rgba(43,28,17,.07); font-size:13.5px; gap:10px}
+  .admin-row:last-child{border-bottom:0}
+  .admin-row .lbl{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .admin-row .cnt{font-variant-numeric:tabular-nums; font-weight:700; color:var(--navy); white-space:nowrap}
+  .admin-row.total{font-weight:700}
+  .bar{height:5px; border-radius:3px; background:rgba(18,40,58,.08); margin:0 0 8px; overflow:hidden}
+  .bar > i{display:block; height:100%; background:linear-gradient(90deg,var(--gold),var(--gold-2)); width:0}
+  .status-grid{display:grid; grid-template-columns:auto 1fr; gap:6px 10px; font-size:12.5px; margin:0 0 10px}
+  .status-grid dt{color:var(--sub); white-space:nowrap}
+  .status-grid dd{margin:0; color:var(--ink); font-weight:600; word-break:break-all}
+  .tag-inline{font-size:11px; font-weight:600; color:var(--gold); margin-left:6px}
+  .json-area{
+    width:100%; min-height:210px; padding:10px; border-radius:10px;
+    border:1px solid rgba(43,28,17,.18); background:#fdfaf3;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:11.5px; line-height:1.5; color:var(--ink); resize:vertical;
+  }
+  .json-area:focus{outline:2px solid var(--gold); border-color:var(--gold)}
+  .json-row{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:8px}
+  .json-row .status{font-size:11.5px; color:var(--sub); flex:1; min-width:0}
+  .json-row .status.ok{color:#1c6b3a}
+  .json-row .status.err{color:var(--warn)}
+  .admin details{margin-top:10px; font-size:12px; color:var(--sub)}
+  .admin pre{white-space:pre-wrap; word-break:break-all; background:#fdfaf3; border:1px solid rgba(43,28,17,.1);
+    border-radius:10px; padding:10px; font-size:11.5px; margin:8px 0 0; max-height:240px; overflow:auto}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- 관리자 모드 제휴 상태 배너 (0개 🔴 체험 / 1~3개 🟡 부분 수익화 / 4개 🟢 전체 수익화 → 자동 숨김) -->
+  <div class="admin-banner" id="adminWarning" role="alert" hidden>
+    <p class="aw-title" id="adminWarningTitle"></p>
+    <p class="aw-meta" id="adminWarningMeta"></p>
+  </div>
+
+  <header class="hero">
+    <div class="kicker">GANGNEUNG · EP.04</div>
+    <h1>강릉 또 갔다면,<br>이번엔 사천항!</h1>
+    <p class="hero-sub"><span class="dot"></span>연중무휴! 사천항 주문진물회 &amp; 숙소 2곳</p>
+    <div class="hero-tags">
+      <span class="hero-tag">프로필 링크 <b>'사천04'</b></span>
+      <span class="hero-tag" id="utmBadge" hidden></span>
+    </div>
+  </header>
+
+  <!-- ① 맛집 -->
+  <section class="block" id="food">
+    <h2><span class="num">01</span> 맛집</h2>
+    <article class="card">
+      <div class="card-top">
+        <h3>사천항주문진물회</h3>
+        <span class="badge">연중무휴 · 09:00~20:30</span>
+      </div>
+      <p class="addr">강원특별자치도 강릉시 사천면 진리항구길 49</p>
+      <ul class="meta">
+        <li>구글 평점 3.7 · 리뷰 838건 <span class="stamp" data-verified>2026-12-30 조회 기준</span></li>
+        <li>영업시간: 월~토 09:00~20:30 · 일 08:00~20:00 <span class="stamp">영업시간은 매장 공지에 따라 다를 수 있음</span></li>
+        <li>연중무휴 (휴무일 없음)</li>
+      </ul>
+      <div class="cost-box" id="mealCost">
+        <p class="cost-title">💰 2인 식사 예상 비용</p>
+        <p class="cost-main">우럭미역국 약 12,000원 · 가자미물회 약 20,000원 · <b>2인 한 끼 약 32,000원~</b></p>
+        <p class="cost-src">우럭미역국 12,000원 · 가자미물회 20,000원 · 가자미회덮밥 20,000원 · 광어물회 25,000원 · 섞어물회 25,000원 · 자연산 쥐치물회 28,000원 · 오징어물회 38,000원 (2026-12-30 공개 메뉴 자료 기준 · 방문 전 매장 확인 기준)<br>물회 1그릇 + 우럭미역국 1그릇 기준 · 실제 가격은 매장 메뉴판에서 확인해 주세요.</p>
+      </div>
+      <p class="notice-line">사천항 바로 앞 · 연중무휴 · 영업 09:00~20:30 (일 08:00~20:00) — 방문 전 매장 공지를 확인해 주세요.</p>
+      <a class="btn" data-slot="munhoe" href="http://place.map.kakao.com/24070516" target="_blank" rel="noopener">
+        <span class="btn-label" data-default="카카오맵 지도 보기">카카오맵 지도 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <!-- ② 숙소 -->
+  <section class="block" id="stay">
+    <h2><span class="num">02</span> 숙소 <small>사천항 주문진물회 기준</small></h2>
+    <p class="aff-note" id="affNoteStrong" hidden>[제휴광고] 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
+    <p class="aff-note calm" id="affNoteCalm">현재 등록된 제휴 링크는 없으며, 추후 숙박 예약 제휴 링크가 연결되면 일정액의 수수료가 발생할 수 있습니다.</p>
+
+    <div class="cmp-wrap">
+      <h3>숙소 2곳 · 선택 이유 비교표</h3>
+      <table class="cmp-table" aria-label="컨피네스 오션 스위트와 라메르 호텔 선택 이유 비교">
+        <thead>
+          <tr><th scope="col">비교 항목</th><th scope="col">컨피네스 오션 스위트</th><th scope="col">라메르 호텔</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">여행 스타일</th><td><b>사천항 · 사천진해변 도보 이동 중심</b></td><td><b>사천해변 · 차량 · 오션뷰 중심</b></td></tr>
+          <tr><th scope="row">추천 대상</th><td><b>뚜벅이 · 가족 여행 추천</b></td><td>가성비 오션뷰 · 커플 여행</td></tr>
+          <tr><th scope="row">주소</th><td>사천면 진리항구2길 5</td><td>사천면 해안로 877</td></tr>
+          <tr><th scope="row">맛집에서</th><td>약 도보 3분 (0.2km)</td><td>약 차량 4분 (1.4km)</td></tr>
+          <tr><th scope="row">객실 전망</th><td>오션뷰·마운틴뷰 객실 보유 (객실별 확인)</td><td>오션 트윈 객실 보유 (객실별 확인)</td></tr>
+          <tr><th scope="row">평점</th><td>구글 4.3 (308건)</td><td>구글 3.6 (142건) · 아고다 8.0 (580건)</td></tr>
+          <tr><th scope="row">12/30 참고가</th><td>22만 원대~</td><td>9.9만 원대~</td></tr>
+        </tbody>
+      </table>
+      <p class="cmp-note">※ 맛집(사천항 주문진물회) 기준 이동 시간·거리 · 2026-12-30 조회 기준. 이동 시간은 교통 상황에 따라 달라질 수 있고, 객실 전망·주차·수영장 등 이용 조건은 객실·시즌별로 다를 수 있습니다.</p>
+    </div>
+    <p class="notice-box" id="stayPriceNote"><strong>숙박비 기준</strong> — 성인 2인 · 1객실 · 1박 기준 · 날짜·객실·전망·조식·세금·환불 조건별 상이. 표시 가격은 참고가이며, 숙박 예정일·객실 유형별 실제 가격은 예약 페이지에서 확인해 주세요.</p>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>컨피네스 오션 스위트</h3>
+        <span class="badge">약 도보 3분</span>
+      </div>
+      <p class="addr">사천면 진리항구2길 5</p>
+      <ul class="meta">
+        <li>사천항주문진물회에서 약 도보 3분 (0.2km)</li>
+        <li>사천항 바로 앞 · 사천진해변 도보 3분 · 도보 이동 중심</li>
+        <li>4성급 · 296실 · 체크인 15:00 / 체크아웃 11:00</li>
+        <li>오션뷰·마운틴뷰 객실 보유 (객실별 확인) · 구글 4.3 · 리뷰 308건 <span class="stamp" data-verified>2026-12-30 조회 기준</span></li>
+        <li>12/30 1박 참고가: 주니어 스위트 더블(바다전망) 22만 원대~ (아고다 기준)</li>
+        <li>성인 2인 · 1객실 · 1박 기준 · 날짜·객실·전망·조식·세금·환불 조건별 상이</li>
+      </ul>
+      <a class="btn" data-slot="chonpines" href="http://place.map.kakao.com/1662632917" target="_blank" rel="noopener">
+        <span class="btn-label" data-default="지도·정보 보기" data-partner="객실 가격·예약 확인하기">지도·정보 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>라메르 호텔</h3>
+        <span class="badge">약 차량 4분</span>
+      </div>
+      <p class="addr">사천면 해안로 877</p>
+      <ul class="meta">
+        <li>사천항주문진물회에서 약 차량 4분 (1.4km)</li>
+        <li>사천해변 바로 앞 · 차량·오션뷰 중심 · 가성비 추천</li>
+        <li>오션 트윈 객실 보유 (객실별 확인)</li>
+        <li>구글 3.6 · 리뷰 142건 · 아고다 8.0 · 리뷰 580건 <span class="stamp" data-verified>2026-12-30 조회 기준</span></li>
+        <li>12/30 1박 참고가: 트윈 8.9만 원대~ / 오션 트윈 9.9만 원대~ (아고다 기준)</li>
+        <li>성인 2인 · 1객실 · 1박 기준 · 날짜·객실·전망·조식·세금·환불 조건별 상이</li>
+      </ul>
+      <a class="btn" data-slot="lamer" href="http://place.map.kakao.com/1638837745" target="_blank" rel="noopener">
+        <span class="btn-label" data-default="지도·정보 보기" data-partner="객실 가격·예약 확인하기">지도·정보 보기</span><span class="arrow">→</span>
+      </a>
+    </article>
+  </section>
+
+  <!-- ③ 1박 2일 추천 일정 -->
+  <section class="block" id="itinerary">
+    <h2><span class="num">03</span> 1박 2일 추천 일정 <small>사천항 주문진물회 기준</small></h2>
+    <div class="card itinerary">
+      <div class="day-head">1일차</div>
+      <ol class="timeline">
+        <li><span class="time">도착</span><span class="what">강릉 도착<small>강릉 북부 사천면 · 주문진 IC 인근</small></span></li>
+        <li><span class="time">점심</span><span class="what">사천항주문진물회 · 물회·우럭미역국<small>연중무휴 · 09:00~20:30 (일 08:00~20:00)</small></span></li>
+        <li><span class="time">오후</span><span class="what">사천진해변 산책<small>사천항주문진물회에서 약 도보 11분 (0.7km)</small></span></li>
+        <li><span class="time">15:00</span><span class="what">호텔 체크인<small>컨피네스 오션 스위트 또는 라메르 호텔</small></span></li>
+        <li><span class="time">저녁</span><span class="what">사천항 야경 · 저녁 식사<small>사천항 · 사천진해변 산책로</small></span></li>
+      </ol>
+      <div class="day-head">2일차</div>
+      <ol class="timeline">
+        <li><span class="time">아침</span><span class="what">아침 바다<small>사천진해변 또는 사천해변</small></span></li>
+        <li><span class="time">11:00</span><span class="what">체크아웃</span></li>
+        <li><span class="time">오전</span><span class="what">사천해변 산책 · 카페</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ④ 지역업체 광고·협업 문의 -->
+  <section class="block" id="contact">
+    <h2><span class="num">04</span> 지역업체 광고·협업 문의</h2>
+    <div class="card">
+      <p class="contact-copy">강릉 지역 업체의 숙소·식당 소개와 광고·협업 문의를 받습니다.</p>
+      <a class="btn gold" id="adInquiry" data-slot="ad_inquiry" href="mailto:kyotei22@gmail.com">
+        <span class="btn-label">📩 지역업체 광고·협업 문의</span><span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 관리자 모드 -->
+  <section class="admin" id="admin" hidden>
+    <div class="admin-head">
+      <h2>관리자 모드</h2>
+      <span class="admin-tag">?admin</span>
+    </div>
+
+    <div class="admin-card">
+      <h3>연결 상태</h3>
+      <dl class="status-grid" id="statusGrid"></dl>
+      <p class="hint">방문자에게는 <code>links.json</code> 내용이 그대로 적용됩니다. 이 브라우저에 저장되는 것은 <strong>미리보기 클릭 수</strong>뿐입니다.</p>
+    </div>
+
+    <div class="admin-card">
+      <h3>미리보기 클릭 집계 <span class="tag-inline">이 브라우저에서만</span></h3>
+      <p class="hint">실제 방문자 클릭은 GA4 이벤트 <code>hub_click</code> (slot · utm_source · utm_content)으로 집계됩니다.</p>
+      <div id="clickReport"></div>
+    </div>
+
+    <div class="admin-card">
+      <h3>links.json 편집(초안)</h3>
+      <p class="hint">아래 내용을 고친 뒤 <strong>links.json 복사</strong>를 누르고, 실제 <code>sacheon04/links.json</code> 파일에 붙여넣어 재배포하세요. 이 화면의 수정은 브라우저에 저장되지 않습니다.</p>
+      <textarea id="linksJson" class="json-area" spellcheck="false" aria-label="links.json 편집 초안"></textarea>
+      <div class="json-row">
+        <span class="status" id="jsonStatus">JSON 정상</span>
+        <button class="btn gold small" id="copyLinksJson" type="button">links.json 복사</button>
+      </div>
+    </div>
+
+    <div class="admin-card">
+      <h3>미리보기 클릭 초기화</h3>
+      <p class="hint">이 브라우저의 미리보기 클릭 수만 지웁니다. links.json과 GA4 집계는 그대로입니다.</p>
+      <button class="btn danger" id="resetClicks" type="button">미리보기 클릭 초기화</button>
+      <details>
+        <summary>저장된 미리보기 JSON 보기</summary>
+        <pre id="jsonView"></pre>
+      </details>
+    </div>
+  </section>
+
+  <!-- 고지 -->
+  <footer class="foot">
+    <p>이 페이지의 사진은 실제 방문 사진이 아닌 <strong>AI 연출 이미지</strong>입니다.</p>
+    <p id="footAffStrong" hidden><strong>[제휴광고]</strong> 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
+    <p id="footAffCalm">현재 등록된 제휴 링크는 없으며, 추후 숙박 예약 제휴 링크가 연결되면 일정액의 수수료가 발생할 수 있습니다.</p>
+    <p>가격·평점·영업시간은 <span data-verified>2026-12-30 조회 기준</span>이며 방문 전에 꼭 확인해 주세요.</p>
+    <p>사천항주문진물회는 연중무휴로 운영하며, 영업시간은 매장 공지에 따라 다를 수 있습니다.</p>
+    <p class="brand-foot"><strong>한끼한밤</strong> · @hankki.hanbam</p>
+    <p class="brand-slogan">맛있는 한 끼, 설레는 하룻밤</p>
+    <p class="tiny">강릉 사천항 1박 2일 · 물회 링크 허브 · 프로필 링크 '사천04'</p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  "use strict";
+
+  var PREVIEW_KEY = "sa04_ep04_hub_v1_preview_clicks";  // 미리보기/테스트 클릭 수 전용 (links.json 링크는 저장하지 않음)
+  var UTM_KEY = "sa04_ep04_hub_v1_utm";                 // sessionStorage: 유입 경로 기억
+
+  var SLOT_IDS = ["munhoe", "chonpines", "lamer", "ad_inquiry"];
+  var LINK_SLOT_IDS = ["munhoe", "chonpines", "lamer"];
+  var PARTNER_SLOT_IDS = ["chonpines", "lamer"];
+
+  var SLOT_META = {
+    munhoe:     { label:"사천항주문진물회 · 카카오맵",           def:"http://place.map.kakao.com/24070516" },
+    chonpines:  { label:"컨피네스 오션 스위트",                  def:"http://place.map.kakao.com/1662632917" },
+    lamer:      { label:"라메르 호텔",                           def:"http://place.map.kakao.com/1638837745" },
+    ad_inquiry: { label:"📩 지역업체 광고·협업 문의",              def:"" }
+  };
+
+  function defaultData(){
+    return {
+      episode: "ep04-sacheon",
+      verifiedAt: "2026-12-30",
+      affiliateActive: false,
+      ga4MeasurementId: "",
+      contactEmail: "kyotei22@gmail.com",
+      slots: {
+        munhoe:     { url:"http://place.map.kakao.com/24070516", affiliate:false, label:"카카오맵 지도 보기" },
+        chonpines:  { url:"http://place.map.kakao.com/1662632917", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
+        lamer:      { url:"http://place.map.kakao.com/1638837745", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" }
+      }
+    };
+  }
+
+  function validUrl(u){
+    if(typeof u !== "string") return false;
+    u = u.trim();
+    if(!u || u.length > 2000) return false;
+    if(/\s/.test(u)) return false;
+    return /^https?:\/\/[^\s]+$/i.test(u);
+  }
+  function cleanStr(v, max){
+    return typeof v === "string" ? v.trim().slice(0, max || 200) : "";
+  }
+  function normalizeData(j){
+    var d = defaultData();
+    if(!j || typeof j !== "object") return d;
+    var v = cleanStr(j.verifiedAt, 20);
+    if(/^\d{4}-\d{2}-\d{2}$/.test(v)) d.verifiedAt = v;
+    d.affiliateActive = (j.affiliateActive === true);
+    var g = cleanStr(j.ga4MeasurementId, 30);
+    if(/^G-[A-Za-z0-9]{4,20}$/.test(g)) d.ga4MeasurementId = g;
+    var em = cleanStr(j.contactEmail, 120);
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) d.contactEmail = em;
+    if(j.slots && typeof j.slots === "object"){
+      LINK_SLOT_IDS.forEach(function(id){
+        var s = j.slots[id];
+        if(!s || typeof s !== "object") return;
+        if(validUrl(s.url)) d.slots[id].url = s.url.trim();
+        d.slots[id].affiliate = (s.affiliate === true);
+        var lb = cleanStr(s.label, 40); if(lb) d.slots[id].label = lb;
+        var pl = cleanStr(s.partnerLabel, 40); if(pl) d.slots[id].partnerLabel = pl;
+      });
+    }
+    return d;
+  }
+
+  function exportData(){
+    var out = {
+      episode: data.episode || "ep04-sacheon",
+      verifiedAt: data.verifiedAt,
+      affiliateActive: data.affiliateActive,
+      ga4MeasurementId: data.ga4MeasurementId,
+      contactEmail: data.contactEmail,
+      slots: {}
+    };
+    LINK_SLOT_IDS.forEach(function(id){
+      var s = data.slots[id];
+      var o = { url: s.url, affiliate: s.affiliate === true, label: s.label };
+      if(s.partnerLabel) o.partnerLabel = s.partnerLabel;
+      out.slots[id] = o;
+    });
+    return out;
+  }
+
+  function loadPreview(){
+    var s = { clicks:{} };
+    try{
+      var raw = localStorage.getItem(PREVIEW_KEY);
+      if(raw){
+        var p = JSON.parse(raw);
+        if(p && typeof p === "object" && p.clicks && typeof p.clicks === "object") s.clicks = p.clicks;
+      }
+    }catch(e){}
+    return s;
+  }
+  function savePreview(){
+    try{
+      localStorage.setItem(PREVIEW_KEY, JSON.stringify({ clicks: previewState.clicks, updatedAt: new Date().toISOString() }));
+    }catch(e){}
+  }
+
+  function captureUtm(){
+    var q = new URLSearchParams(location.search);
+    var s = { source:"", content:"" };
+    try{
+      var raw = sessionStorage.getItem(UTM_KEY);
+      if(raw){
+        var p = JSON.parse(raw);
+        if(p && typeof p === "object"){ s.source = cleanStr(p.source, 40); s.content = cleanStr(p.content, 40); }
+      }
+    }catch(e){}
+    if(q.has("utm_source")) s.source = cleanStr(q.get("utm_source"), 40);
+    if(q.has("utm_content")) s.content = cleanStr(q.get("utm_content"), 40);
+    try{ sessionStorage.setItem(UTM_KEY, JSON.stringify(s)); }catch(e){}
+    return { source: s.source || "direct", content: s.content || "", hasSource: !!s.source, hasContent: !!s.content };
+  }
+
+  var previewState = loadPreview();
+  var adminOn = new URLSearchParams(location.search).has("admin");
+  var utm = captureUtm();
+  var data = defaultData();
+  var linkSource = "fallback";   // "links.json" | "fallback"
+  var gaLoaded = false;
+  var adminBuilt = false;
+  var els = {};
+
+  /* ── GA4 (links.json의 ga4MeasurementId가 있을 때만 동적 로드) ── */
+  function initGA(){
+    var id = data.ga4MeasurementId;
+    if(!id) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", id, { transport_type: "beacon" });
+    var sc = document.createElement("script");
+    sc.async = true;
+    sc.setAttribute("data-ga4", "1");
+    sc.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+    document.head.appendChild(sc);
+    gaLoaded = true;
+  }
+
+  function trackClick(slotId, url){
+    if(!gaLoaded || typeof window.gtag !== "function") return;
+    try{
+      window.gtag("event", "hub_click", {
+        slot: slotId,
+        utm_source: utm.source,
+        utm_content: utm.content,
+        link_url: url || "",
+        page_location: location.href,
+        page_title: document.title
+      });
+    }catch(e){}
+  }
+
+  /* ── 버튼 href·라벨을 links.json 내용에 맞춤 ── */
+  function applyLinks(){
+    var btns = document.querySelectorAll("a.btn[data-slot]");
+    for(var i=0;i<btns.length;i++){
+      var a = btns[i];
+      var id = a.getAttribute("data-slot");
+      if(id === "ad_inquiry"){
+        a.setAttribute("href", "mailto:" + data.contactEmail + "?subject=" +
+          encodeURIComponent("[강릉 사천항 4호] 지역업체 광고·협업 문의"));
+        continue;
+      }
+      var meta = SLOT_META[id];
+      if(!meta) continue;
+      var slot = data.slots[id] || {};
+      var url = validUrl(slot.url) ? slot.url.trim() : meta.def;
+      a.setAttribute("href", url);
+      var lbl = a.querySelector(".btn-label");
+      if(lbl){
+        var fallbackLabel = lbl.getAttribute("data-default") || lbl.textContent;
+        var txt = (slot.affiliate && slot.partnerLabel) ? slot.partnerLabel : (slot.label || fallbackLabel);
+        lbl.textContent = txt;
+      }
+      a.classList.toggle("is-partner", slot.affiliate === true);
+      a.setAttribute("rel", slot.affiliate ? "noopener sponsored" : "noopener");
+    }
+    var stamps = document.querySelectorAll("[data-verified]");
+    for(var k=0;k<stamps.length;k++){
+      stamps[k].textContent = data.verifiedAt + " 조회 기준";
+    }
+    applyDisclosure();
+  }
+
+  /* ── 제휴 고지: affiliate:true 링크가 1개 이상일 때만 [제휴광고] 문구, 없으면 담백한 안내 ── */
+  function applyDisclosure(){
+    var on = partnerCount() > 0;
+    var strong = [document.getElementById("affNoteStrong"), document.getElementById("footAffStrong")];
+    var calm = [document.getElementById("affNoteCalm"), document.getElementById("footAffCalm")];
+    for(var i=0;i<strong.length;i++){ if(strong[i]) strong[i].hidden = !on; }
+    for(var j=0;j<calm.length;j++){ if(calm[j]) calm[j].hidden = on; }
+  }
+
+  /* ── 클릭: 미리보기 카운트(localStorage) + GA4 이벤트 ── */
+  function bindClicks(){
+    var btns = document.querySelectorAll("a.btn[data-slot]");
+    for(var i=0;i<btns.length;i++){
+      (function(a){
+        a.addEventListener("click", function(){
+          var id = a.getAttribute("data-slot");
+          var n = previewState.clicks[id];
+          previewState.clicks[id] = (typeof n === "number" ? n : 0) + 1;
+          savePreview();
+          trackClick(id, a.getAttribute("href"));
+          if(adminOn) renderAdmin();
+        });
+      })(btns[i]);
+    }
+  }
+
+  /* ── links.json 로드 ── */
+  function loadLinks(){
+    return fetch("./links.json", { cache: "no-store" })
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        data = normalizeData(j);
+        linkSource = "links.json";
+        document.documentElement.setAttribute("data-links-source", "links.json");
+      })
+      .catch(function(){
+        linkSource = "fallback";
+        document.documentElement.setAttribute("data-links-source", "fallback");
+      });
+  }
+
+  /* ── 관리자 화면 ── */
+  function isHttpsUrl(u){
+    return validUrl(u) && /^https:\/\//i.test(u.trim());
+  }
+  function registeredPartnerIds(){
+    var out = [];
+    for(var i=0;i<PARTNER_SLOT_IDS.length;i++){
+      var s = data.slots[PARTNER_SLOT_IDS[i]];
+      if(s && s.affiliate === true && isHttpsUrl(s.url)) out.push(PARTNER_SLOT_IDS[i]);
+    }
+    return out;
+  }
+  function partnerCount(){
+    return registeredPartnerIds().length;
+  }
+  /* 제휴 상태 3단계: 0개 🔴 체험 / 1~3개 🟡 부분 수익화 / 4개 🟢 전체 수익화 */
+  function affiliateStage(){
+    var n = partnerCount();
+    var total = PARTNER_SLOT_IDS.length;
+    if(n === 0){
+      return { key:"trial", count:n, total:total, banner:true,
+        title:"🔴 체험 상태 — 제휴 링크 0/" + total + " 등록 (실제 수익 미발생)" };
+    }
+    if(n < total){
+      return { key:"partial", count:n, total:total, banner:true,
+        title:"🟡 부분 수익화 — 제휴 링크 " + n + "/" + total + " 등록 (등록된 슬롯만 수익 발생)" };
+    }
+    return { key:"full", count:n, total:total, banner:false,
+      title:"🟢 전체 수익화 — 제휴 링크 " + total + "/" + total + " 등록" };
+  }
+
+  function fmtUtm(){
+    if(!utm.hasSource && !utm.hasContent) return "유입: 직접 방문 (utm_source 없음)";
+    return "유입: utm_source=" + utm.source + " · utm_content=" + (utm.content || "(없음)");
+  }
+
+  function buildAdmin(){
+    if(!adminOn) return;
+    document.getElementById("admin").hidden = false;
+    var badge = document.getElementById("utmBadge");
+    badge.hidden = false;
+
+    // 연결 상태
+    var grid = document.getElementById("statusGrid");
+    grid.innerHTML = "";
+    function addRow(k, v){
+      var dt = document.createElement("dt"); dt.textContent = k;
+      var dd = document.createElement("dd"); dd.textContent = v;
+      grid.appendChild(dt); grid.appendChild(dd);
+    }
+    var stage = affiliateStage();
+    addRow("링크 데이터", linkSource === "links.json" ? "links.json 로드됨" : "links.json 없음 → 기본값 사용");
+    addRow("기준일", data.verifiedAt + " 조회 기준");
+    addRow("제휴 상태", stage.title);
+    addRow("제휴 링크", stage.count + " / " + stage.total + " 등록 · affiliateActive: " + (data.affiliateActive ? "true" : "false"));
+    addRow("GA4", data.ga4MeasurementId ? ("연결됨 · " + data.ga4MeasurementId) : "미설정 (ga4MeasurementId 비어 있음)");
+    addRow("유입 경로", fmtUtm().replace(/^유입: /, ""));
+
+    // 클릭 리포트
+    var rep = document.getElementById("clickReport");
+    rep.innerHTML = "";
+    var totalRow = document.createElement("div");
+    totalRow.className = "admin-row total";
+    totalRow.innerHTML = '<span class="lbl">전체 미리보기 클릭</span><span class="cnt" id="totalClicks">0</span>';
+    rep.appendChild(totalRow);
+
+    SLOT_IDS.forEach(function(id){
+      var meta = SLOT_META[id];
+      var row = document.createElement("div");
+      row.className = "admin-row";
+      var l = document.createElement("span"); l.className = "lbl"; l.textContent = meta.label;
+      var c = document.createElement("span"); c.className = "cnt"; c.textContent = "0회";
+      row.appendChild(l); row.appendChild(c);
+      rep.appendChild(row);
+      var bar = document.createElement("div"); bar.className = "bar";
+      var fill = document.createElement("i"); bar.appendChild(fill);
+      rep.appendChild(bar);
+      els[id] = { cnt:c, fill:fill };
+    });
+
+    // links.json 편집(초안)
+    var ta = document.getElementById("linksJson");
+    ta.value = JSON.stringify(exportData(), null, 2);
+    ta.addEventListener("input", function(){
+      var st = document.getElementById("jsonStatus");
+      try{
+        var p = JSON.parse(ta.value);
+        if(!p || typeof p !== "object") throw new Error("JSON 객체가 아닙니다");
+        st.className = "status ok";
+        st.textContent = "JSON 정상 — 복사해서 links.json에 붙여넣으세요";
+      }catch(e){
+        st.className = "status err";
+        st.textContent = "JSON 오류: " + e.message;
+      }
+    });
+    document.getElementById("copyLinksJson").onclick = function(){
+      var st = document.getElementById("jsonStatus");
+      var done = function(ok){
+        st.className = "status " + (ok ? "ok" : "err");
+        st.textContent = ok ? "복사됨 — links.json에 붙여넣고 재배포하세요" : "복사 실패 — 직접 선택해 복사해 주세요";
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(ta.value).then(function(){ done(true); }, function(){
+          try{ ta.focus(); ta.select(); done(document.execCommand("copy")); }catch(e){ done(false); }
+        });
+      }else{
+        try{ ta.focus(); ta.select(); done(document.execCommand("copy")); }catch(e){ done(false); }
+      }
+    };
+
+    document.getElementById("resetClicks").onclick = function(){
+      if(!window.confirm("이 브라우저의 미리보기 클릭 수를 초기화할까요?")) return;
+      previewState = { clicks:{} };
+      try{ localStorage.removeItem(PREVIEW_KEY); }catch(e){}
+      renderAdmin();
+    };
+
+    adminBuilt = true;
+    renderAdmin();
+  }
+
+  function renderAdmin(){
+    if(!adminOn) return;
+    // 제휴 상태 3단계 배너 (0개 체험 / 1~3개 부분 수익화 / 4개 전체 수익화 → 배너 자동 숨김)
+    var stage = affiliateStage();
+    var warn = document.getElementById("adminWarning");
+    var adminEl = document.getElementById("admin");
+    if(adminEl) adminEl.setAttribute("data-aff-stage", stage.key);
+    document.getElementById("adminWarningTitle").textContent = stage.title;
+    if(stage.banner){
+      warn.hidden = false;
+      warn.setAttribute("data-stage", stage.key);
+      document.getElementById("adminWarningMeta").textContent =
+        "affiliateActive: " + (data.affiliateActive ? "true" : "false") +
+        " · 제휴 링크 " + stage.count + "/" + stage.total + " 등록" +
+        (stage.count ? " (" + registeredPartnerIds().join(", ") + ")" : "") +
+        " · GA4 " + (data.ga4MeasurementId || "미설정") +
+        " · 링크 데이터: " + (linkSource === "links.json" ? "links.json" : "기본값");
+    }else{
+      warn.hidden = true;
+      warn.removeAttribute("data-stage");
+    }
+    var badge = document.getElementById("utmBadge");
+    badge.hidden = false;
+    badge.textContent = fmtUtm();
+    badge.setAttribute("data-utm-source", utm.source);
+    badge.setAttribute("data-utm-content", utm.content);
+
+    if(!adminBuilt) return;
+
+    var tc = document.getElementById("totalClicks");
+    var total = 0;
+    for(var k in previewState.clicks){ if(typeof previewState.clicks[k] === "number") total += previewState.clicks[k]; }
+    if(tc) tc.textContent = total;
+
+    var max = 1;
+    SLOT_IDS.forEach(function(id){ var v = previewState.clicks[id] || 0; if(v > max) max = v; });
+    SLOT_IDS.forEach(function(id){
+      var e = els[id]; if(!e) return;
+      var v = (typeof previewState.clicks[id] === "number") ? previewState.clicks[id] : 0;
+      e.cnt.textContent = v + "회";
+      e.fill.style.width = Math.round((v / max) * 100) + "%";
+    });
+    renderPreviewJson();
+  }
+
+  function renderPreviewJson(){
+    var pre = document.getElementById("jsonView");
+    if(pre) pre.textContent = JSON.stringify(previewState, null, 2);
+  }
+
+  /* ── 초기화 ── */
+  applyLinks();
+  bindClicks();
+
+  loadLinks().then(function(){
+    applyLinks();
+    initGA();
+    if(adminOn) buildAdmin();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "episode": "ep04-sacheon",
+  "verifiedAt": "2026-12-30",
+  "affiliateActive": false,
+  "ga4MeasurementId": "G-W44Z31K57D",
+  "contactEmail": "kyotei22@gmail.com",
+  "slots": {
+    "munhoe": {
+      "url": "http://place.map.kakao.com/24070516",
+      "affiliate": false,
+      "label": "카카오맵 지도 보기"
+    },
+    "chonpines": {
+      "url": "http://place.map.kakao.com/1662632917",
+      "affiliate": false,
+      "label": "지도·정보 보기",
+      "partnerLabel": "객실 가격·예약 확인하기"
+    },
+    "lamer": {
+      "url": "http://place.map.kakao.com/1638837745",
+      "affiliate": false,
+      "label": "지도·정보 보기",
+      "partnerLabel": "객실 가격·예약 확인하기"
+    }
+  }
+}
