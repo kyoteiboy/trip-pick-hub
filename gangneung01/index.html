@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#12283a">
 <link rel="icon" href="data:,">
-<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 짬뽕순두부 하나로 끝내는 강릉 1박 2일: 동화가든 본점, 바다 보이는 숙소 2곳, 짬뽕순두부 밀키트 링크 모음 (2026-12-29 조회 기준)">
+<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 강릉 여행, 맛집 근처에서 어디서 잘까? 동화가든 본점과 강문해변 도보권·경포호 차량권 숙소 2곳, 순두부찌개 밀키트 링크 모음 (2026-12-29 조회 기준)">
 <title>강릉 1박 2일 · 짬뽕순두부 링크 허브 · 한끼한밤</title>
 <style>
   :root{
@@ -117,6 +117,30 @@
     color:#5a3b14; font-size:12.5px; line-height:1.55; font-weight:700;
   }
 
+  /* ── 식사 예상 비용 ── */
+  .cost-box{
+    margin:10px 0 0; padding:11px 12px; border-radius:12px;
+    background:rgba(195,146,74,.12); border:1px solid rgba(195,146,74,.42);
+    font-size:13px; line-height:1.6; color:#3d3022;
+  }
+  .cost-box .cost-title{margin:0 0 4px; font-size:12.5px; font-weight:700; color:var(--navy); letter-spacing:.01em}
+  .cost-box .cost-main{margin:0; font-size:14px; font-weight:700; color:var(--espresso)}
+  .cost-box .cost-main b{color:#8a5a16}
+  .cost-box .cost-src{margin:4px 0 0; font-size:11.5px; color:#6b5a44; line-height:1.5}
+
+  /* ── 숙소 선택 이유 비교표 ── */
+  .cmp-wrap{margin:0 0 10px; background:var(--cream-2); border:1px solid var(--line); border-radius:18px; padding:14px 12px 12px; box-shadow:0 4px 14px rgba(43,28,17,.06)}
+  .cmp-wrap h3{margin:0 0 8px; font-size:14.5px; font-weight:700; color:var(--navy)}
+  .cmp-table{width:100%; border-collapse:collapse; table-layout:fixed; font-size:12px; line-height:1.45; word-break:keep-all}
+  .cmp-table th, .cmp-table td{padding:6px 5px; border-bottom:1px solid rgba(43,28,17,.08); vertical-align:top; text-align:left}
+  .cmp-table thead th{background:rgba(18,40,58,.06); color:var(--navy); font-weight:700; font-size:11.5px; border-bottom:1px solid rgba(18,40,58,.18)}
+  .cmp-table thead th:first-child{width:22%; border-radius:8px 0 0 0}
+  .cmp-table thead th:last-child{border-radius:0 8px 0 0}
+  .cmp-table tbody th{font-weight:700; color:#4a5560; font-size:11.5px; white-space:nowrap}
+  .cmp-table td b{color:var(--espresso)}
+  .cmp-table tr:last-child th, .cmp-table tr:last-child td{border-bottom:0}
+  .cmp-note{margin:8px 0 0; font-size:11.5px; line-height:1.55; color:#6e7880}
+
   /* ── 버튼 ── */
   .btn{
     display:flex; align-items:center; justify-content:space-between; gap:10px;
@@ -211,10 +235,10 @@
 
   <header class="hero">
     <div class="kicker">GANGNEUNG · EP.01</div>
-    <h1>짬뽕순두부 하나로<br>끝내는 강릉 1박 2일</h1>
-    <p class="hero-sub"><span class="dot"></span>동화가든 본점 · 매주 수요일 휴무</p>
+    <h1>강릉 여행,<br>맛집 근처에서 어디서 잘까?</h1>
+    <p class="hero-sub"><span class="dot"></span>수요일에 가면 헛걸음! 동화가든 &amp; 호텔 2곳</p>
     <div class="hero-tags">
-      <span class="hero-tag">댓글 키워드 <b>'강릉01'</b></span>
+      <span class="hero-tag">프로필 링크 <b>'강릉 01'</b></span>
       <span class="hero-tag" id="utmBadge" hidden></span>
     </div>
   </header>
@@ -230,10 +254,15 @@
       <p class="addr">강원 강릉시 초당순두부길77번길 15</p>
       <ul class="meta">
         <li>구글 평점 3.9 · 리뷰 7,001건 <span class="stamp" data-verified>2026-12-29 조회 기준</span></li>
-        <li>영업시간: 월·화·목~일 07:00~16:00, 17:00~19:00</li>
+        <li>영업시간: 월·화·목~일 07:00~16:00, 17:00~19:00 <span class="stamp">영업 종료 시각은 매장 공지에 따라 다를 수 있음</span></li>
         <li>브레이크타임 16:00~17:00</li>
       </ul>
-      <p class="notice-line">대표 메뉴는 매장 오픈 시간과 주문 가능 시간이 다를 수 있습니다. 방문 전 매장 공지를 확인해 주세요.</p>
+      <div class="cost-box" id="mealCost">
+        <p class="cost-title">💰 2인 식사 예상 비용</p>
+        <p class="cost-main">1인 약 15,000원 · <b>2인 약 30,000원</b> · 4인 약 60,000원</p>
+        <p class="cost-src">대표 메뉴 원조짬순 참고가 약 15,000원 기준 (2026-12-29 공개 메뉴 자료 · 방문 전 매장 확인 기준)<br>1인 1그릇 주문 가정 · 실제 가격은 매장 메뉴판에서 확인해 주세요.</p>
+      </div>
+      <p class="notice-line">매주 수요일 휴무 · 브레이크타임 16:00~17:00 · 대표 메뉴 주문 가능 시간 별도 확인 — 방문 전 매장 공지를 확인해 주세요.</p>
       <a class="btn" data-slot="donghwa" href="http://place.map.kakao.com/7846414" target="_blank" rel="noopener">
         <span class="btn-label" data-default="카카오맵 지도 보기">카카오맵 지도 보기</span><span class="arrow">→</span>
       </a>
@@ -245,6 +274,25 @@
     <h2><span class="num">02</span> 숙소 <small>동화가든 본점 기준</small></h2>
     <p class="aff-note">[제휴광고] 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
 
+    <div class="cmp-wrap">
+      <h3>숙소 2곳 · 선택 이유 비교표</h3>
+      <table class="cmp-table" aria-label="세인트존스호텔과 스카이베이호텔 경포 선택 이유 비교">
+        <thead>
+          <tr><th scope="col">비교 항목</th><th scope="col">세인트존스호텔</th><th scope="col">스카이베이호텔 경포</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">여행 스타일</th><td><b>강문해변 · 도보 이동 중심</b></td><td><b>경포호·바다 · 차량 이동 중심</b></td></tr>
+          <tr><th scope="row">추천 대상</th><td><b>뚜벅이 추천</b></td><td>경포 일정 · 전망 중심 여행</td></tr>
+          <tr><th scope="row">주소</th><td>강릉시 창해로 307</td><td>강릉시 해안로 476</td></tr>
+          <tr><th scope="row">맛집에서</th><td>약 도보 15분 (1.0km)</td><td>약 차량 4분 (1.9km)</td></tr>
+          <tr><th scope="row">객실 전망</th><td>객실별 확인</td><td>오션뷰 객실 보유 (객실별 확인)</td></tr>
+          <tr><th scope="row">주차·수영장</th><td>이용 조건 확인 필요</td><td>이용 조건 확인 필요</td></tr>
+        </tbody>
+      </table>
+      <p class="cmp-note">※ 맛집(동화가든 본점) 기준 이동 시간·거리 · 2026-12-29 조회 기준. 이동 시간은 교통 상황에 따라 달라질 수 있고, 객실 전망·주차·수영장 등 이용 조건은 객실·시즌별로 다를 수 있습니다.</p>
+    </div>
+    <p class="notice-box" id="stayPriceNote"><strong>숙박비 기준</strong> — 성인 2인 · 1객실 · 1박 기준 · 날짜·객실·전망·조식·세금·환불 조건별 상이. 표시 가격은 참고가이며, 숙박 예정일·객실 유형별 실제 가격은 예약 페이지에서 확인해 주세요.</p>
+
     <article class="card">
       <div class="card-top">
         <h3>세인트존스호텔</h3>
@@ -253,27 +301,29 @@
       <p class="addr">강릉시 창해로 307</p>
       <ul class="meta">
         <li>동화가든 본점에서 약 도보 15분 (1.0km)</li>
-        <li>걸어서 다니는 도보권 숙소</li>
+        <li>강문해변 · 도보 이동 중심 · 뚜벅이 추천</li>
+        <li>숙박비 기준: 성인 2인 · 1객실 · 1박 기준 · 날짜·객실·전망·조식·세금·환불 조건별 상이</li>
       </ul>
       <a class="btn" data-slot="stjohn" href="http://place.map.kakao.com/1613530490" target="_blank" rel="noopener">
-        <span class="btn-label" data-default="지도·정보 보기" data-partner="예약 링크 열기">지도·정보 보기</span><span class="arrow">→</span>
+        <span class="btn-label" data-default="지도·정보 보기" data-partner="객실 가격·예약 확인하기">지도·정보 보기</span><span class="arrow">→</span>
       </a>
     </article>
 
     <article class="card">
       <div class="card-top">
         <h3>스카이베이호텔 경포</h3>
-        <span class="badge">약 차량 4분 · 5성</span>
+        <span class="badge">약 차량 4분</span>
       </div>
       <p class="addr">강릉시 해안로 476</p>
       <ul class="meta">
         <li>동화가든 본점에서 약 차량 4분 (1.9km)</li>
-        <li>5성 오션뷰 (해당 객실 한정) · 구글 4.1 · 리뷰 5,131건 <span class="stamp" data-verified>2026-12-29 조회 기준</span></li>
+        <li>경포호·바다 · 차량 이동 중심</li>
+        <li>오션뷰 객실 보유 (객실별 확인) · 구글 4.1 · 리뷰 5,131건 <span class="stamp" data-verified>2026-12-29 조회 기준</span></li>
         <li>1박 참고가: 평일 14만 원대~ / 연말 성수기 32~35만 원대</li>
-        <li>객실·날짜·조식·세금 별도 기준</li>
+        <li>성인 2인 · 1객실 · 1박 기준 · 날짜·객실·전망·조식·세금·환불 조건별 상이</li>
       </ul>
       <a class="btn" data-slot="skybay" href="http://place.map.kakao.com/27507368" target="_blank" rel="noopener">
-        <span class="btn-label" data-default="지도·정보 보기" data-partner="예약 링크 열기">지도·정보 보기</span><span class="arrow">→</span>
+        <span class="btn-label" data-default="지도·정보 보기" data-partner="객실 가격·예약 확인하기">지도·정보 보기</span><span class="arrow">→</span>
       </a>
     </article>
   </section>
@@ -286,17 +336,18 @@
 
     <article class="card plain">
       <h3>한식곳간 강릉식 짬뽕 순두부찌개 830g</h3>
-      <p class="price">참고가 <strong>19,290원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
+      <p class="price">참고가 <strong>약 19,290원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
       <a class="btn gold" data-slot="kit_gomgom" href="#" target="_blank" rel="noopener sponsored">
-        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="제휴 링크 열기">쿠팡에서 보기</span><span class="arrow">→</span>
+        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="쿠팡에서 현재 가격 확인하기">쿠팡에서 보기</span><span class="arrow">→</span>
       </a>
     </article>
 
     <article class="card plain">
       <h3>마이셰프 북창동 소고기 순두부찌개 밀키트 2인분 620g</h3>
-      <p class="price">참고가 <strong>10,350원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
+      <p class="price">참고가 <strong>약 10,350원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
+      <p class="notice-line">※ 짬뽕순두부 외 순두부찌개 대체 옵션</p>
       <a class="btn gold" data-slot="kit_mychef" href="#" target="_blank" rel="noopener sponsored">
-        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="제휴 링크 열기">쿠팡에서 보기</span><span class="arrow">→</span>
+        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="쿠팡에서 현재 가격 확인하기">쿠팡에서 보기</span><span class="arrow">→</span>
       </a>
     </article>
   </section>
@@ -324,11 +375,11 @@
 
   <!-- ⑤ 광고·제작 문의 -->
   <section class="block" id="contact">
-    <h2><span class="num">05</span> 광고 · 제작 문의</h2>
+    <h2><span class="num">05</span> 지역업체 광고·협업 문의</h2>
     <div class="card">
-      <p class="contact-copy">강릉 지역 업체의 광고·숙소·식당 소개와 카드뉴스 제작 문의를 받습니다.</p>
+      <p class="contact-copy">강릉 지역 업체의 숙소·식당 소개와 광고·협업 문의를 받습니다.</p>
       <a class="btn gold" id="adInquiry" data-slot="ad_inquiry" href="mailto:kyotei22@gmail.com">
-        <span class="btn-label">📩 지역업체 광고·제작 문의</span><span class="arrow">→</span>
+        <span class="btn-label">📩 지역업체 광고·협업 문의</span><span class="arrow">→</span>
       </a>
     </div>
   </section>
@@ -354,7 +405,7 @@
 
     <div class="admin-card">
       <h3>links.json 편집(초안)</h3>
-      <p class="hint">아래 내용을 고친 뒤 <strong>links.json 복사</strong>를 누르고, 실제 <code>hub/links.json</code> 파일에 붙여넣어 재배포하세요. 이 화면의 수정은 브라우저에 저장되지 않습니다.</p>
+      <p class="hint">아래 내용을 고친 뒤 <strong>links.json 복사</strong>를 누르고, 실제 <code>gangneung01/links.json</code> 파일에 붙여넣어 재배포하세요. 이 화면의 수정은 브라우저에 저장되지 않습니다.</p>
       <textarea id="linksJson" class="json-area" spellcheck="false" aria-label="links.json 편집 초안"></textarea>
       <div class="json-row">
         <span class="status" id="jsonStatus">JSON 정상</span>
@@ -381,7 +432,7 @@
     <p>소개한 밀키트 2종은 동화가든 공식 판매 제품과 별개의 상품입니다. 동화가든 본점은 매주 수요일 휴무이며, 대표 메뉴는 매장 오픈 시간과 주문 가능 시간이 다를 수 있습니다.</p>
     <p class="brand-foot"><strong>한끼한밤</strong> · @hankki.hanbam</p>
     <p class="brand-slogan">맛있는 한 끼, 설레는 하룻밤</p>
-    <p class="tiny">강릉 1박 2일 · 짬뽕순두부 링크 허브 · 댓글 키워드 '강릉01'</p>
+    <p class="tiny">강릉 1박 2일 · 짬뽕순두부 링크 허브 · 프로필 링크 '강릉 01'</p>
   </footer>
 
 </main>
@@ -406,7 +457,7 @@
     skybay:     { label:"스카이베이호텔 경포",                    def:"http://place.map.kakao.com/27507368" },
     kit_gomgom: { label:"한식곳간 강릉식 짬뽕 순두부찌개 830g", def:URL_COUPANG_GOMGOM },
     kit_mychef: { label:"마이셰프 북창동 소고기 순두부찌개 밀키트 2인분 620g", def:URL_COUPANG_MYCHEF },
-    ad_inquiry: { label:"📩 지역업체 광고·제작 문의",              def:"" }
+    ad_inquiry: { label:"📩 지역업체 광고·협업 문의",              def:"" }
   };
 
   function defaultData(){
@@ -418,10 +469,10 @@
       contactEmail: "kyotei22@gmail.com",
       slots: {
         donghwa:    { url:"http://place.map.kakao.com/7846414", affiliate:false, label:"카카오맵 지도 보기" },
-        stjohn:     { url:"http://place.map.kakao.com/1613530490", affiliate:false, label:"지도·정보 보기", partnerLabel:"예약 링크 열기" },
-        skybay:     { url:"http://place.map.kakao.com/27507368", affiliate:false, label:"지도·정보 보기", partnerLabel:"예약 링크 열기" },
-        kit_gomgom: { url:URL_COUPANG_GOMGOM, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"제휴 링크 열기" },
-        kit_mychef: { url:URL_COUPANG_MYCHEF, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"제휴 링크 열기" }
+        stjohn:     { url:"http://place.map.kakao.com/1613530490", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
+        skybay:     { url:"http://place.map.kakao.com/27507368", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
+        kit_gomgom: { url:URL_COUPANG_GOMGOM, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" },
+        kit_mychef: { url:URL_COUPANG_MYCHEF, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" }
       }
     };
   }
@@ -557,7 +608,7 @@
       var id = a.getAttribute("data-slot");
       if(id === "ad_inquiry"){
         a.setAttribute("href", "mailto:" + data.contactEmail + "?subject=" +
-          encodeURIComponent("[강릉 1호] 지역업체 광고·제작 문의"));
+          encodeURIComponent("[강릉 1호] 지역업체 광고·협업 문의"));
         continue;
       }
       var meta = SLOT_META[id];
@@ -711,7 +762,7 @@
       var st = document.getElementById("jsonStatus");
       var done = function(ok){
         st.className = "status " + (ok ? "ok" : "err");
-        st.textContent = ok ? "복사됨 — hub/links.json에 붙여넣고 재배포하세요" : "복사 실패 — 직접 선택해 복사해 주세요";
+        st.textContent = ok ? "복사됨 — links.json에 붙여넣고 재배포하세요" : "복사 실패 — 직접 선택해 복사해 주세요";
       };
       if(navigator.clipboard && navigator.clipboard.writeText){
         navigator.clipboard.writeText(ta.value).then(function(){ done(true); }, function(){
