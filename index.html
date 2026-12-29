@@ -166,5 +166,13 @@
   </footer>
 
 </main>
+<script>
+  (function(){
+    var q = new URLSearchParams(location.search), f = new URLSearchParams();
+    ["utm_source", "utm_medium", "utm_content"].forEach(function(k){ if(q.get(k)) f.set(k, q.get(k)); });
+    var s = f.toString();
+    if(s) document.querySelector('a.btn[href="./gangneung01/"]').setAttribute("href", "./gangneung01/?" + s);
+  })();
+</script>
 </body>
 </html>
