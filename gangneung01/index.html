@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#12283a">
 <link rel="icon" href="data:,">
-<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 강릉 여행, 맛집 근처에서 어디서 잘까? 동화가든 본점과 강문해변 도보권·경포호 차량권 숙소 2곳, 순두부찌개 밀키트 링크 모음 (2026-12-29 조회 기준)">
+<meta name="description" content="한끼한밤 · 맛있는 한 끼, 설레는 하룻밤 — 강릉 여행, 맛집 근처에서 어디서 잘까? 동화가든 본점과 강문해변 도보권·경포호 차량권 숙소 2곳, 1박 2일 추천 일정을 한 페이지에 (2026-12-29 조회 기준)">
 <title>강릉 1박 2일 · 짬뽕순두부 링크 허브 · 한끼한밤</title>
 <style>
   :root{
@@ -115,6 +115,11 @@
     margin:0 0 10px; padding:9px 12px; border-radius:12px;
     background:rgba(195,146,74,.14); border:1px solid rgba(195,146,74,.5);
     color:#5a3b14; font-size:12.5px; line-height:1.55; font-weight:700;
+  }
+  .aff-note[hidden]{display:none}
+  .aff-note.calm{
+    background:rgba(18,40,58,.05); border-color:rgba(18,40,58,.18);
+    color:#3d4852; font-weight:600;
   }
 
   /* ── 식사 예상 비용 ── */
@@ -272,7 +277,8 @@
   <!-- ② 숙소 -->
   <section class="block" id="stay">
     <h2><span class="num">02</span> 숙소 <small>동화가든 본점 기준</small></h2>
-    <p class="aff-note">[제휴광고] 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
+    <p class="aff-note" id="affNoteStrong" hidden>[제휴광고] 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
+    <p class="aff-note calm" id="affNoteCalm">현재 등록된 제휴 링크는 없으며, 추후 숙박 예약 제휴 링크가 연결되면 일정액의 수수료가 발생할 수 있습니다.</p>
 
     <div class="cmp-wrap">
       <h3>숙소 2곳 · 선택 이유 비교표</h3>
@@ -328,33 +334,9 @@
     </article>
   </section>
 
-  <!-- ③ 집에서 -->
-  <section class="block" id="kit">
-    <h2><span class="num">03</span> 강릉까지 못 가면, 집에서 한 냄비</h2>
-    <p class="aff-note">[제휴광고] 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
-    <p class="notice-box"><strong>※ 별개 상품 안내</strong> — 소개한 밀키트 2종은 <strong>동화가든 공식 판매 제품과 별개의 상품</strong>입니다.</p>
-
-    <article class="card plain">
-      <h3>한식곳간 강릉식 짬뽕 순두부찌개 830g</h3>
-      <p class="price">참고가 <strong>약 19,290원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
-      <a class="btn gold" data-slot="kit_gomgom" href="#" target="_blank" rel="noopener sponsored">
-        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="쿠팡에서 현재 가격 확인하기">쿠팡에서 보기</span><span class="arrow">→</span>
-      </a>
-    </article>
-
-    <article class="card plain">
-      <h3>마이셰프 북창동 소고기 순두부찌개 밀키트 2인분 620g</h3>
-      <p class="price">참고가 <strong>약 10,350원</strong> <span class="stamp" data-verified>2026-12-29 조회 기준</span></p>
-      <p class="notice-line">※ 짬뽕순두부 외 순두부찌개 대체 옵션</p>
-      <a class="btn gold" data-slot="kit_mychef" href="#" target="_blank" rel="noopener sponsored">
-        <span class="btn-label" data-default="쿠팡에서 보기" data-partner="쿠팡에서 현재 가격 확인하기">쿠팡에서 보기</span><span class="arrow">→</span>
-      </a>
-    </article>
-  </section>
-
-  <!-- ④ 1박 2일 추천 일정 -->
+  <!-- ③ 1박 2일 추천 일정 -->
   <section class="block" id="itinerary">
-    <h2><span class="num">04</span> 1박 2일 추천 일정 <small>동화가든 본점 기준</small></h2>
+    <h2><span class="num">03</span> 1박 2일 추천 일정 <small>동화가든 본점 기준</small></h2>
     <div class="card itinerary">
       <div class="day-head">1일차</div>
       <ol class="timeline">
@@ -373,9 +355,9 @@
     </div>
   </section>
 
-  <!-- ⑤ 지역업체 광고·협업 문의 -->
+  <!-- ④ 지역업체 광고·협업 문의 -->
   <section class="block" id="contact">
-    <h2><span class="num">05</span> 지역업체 광고·협업 문의</h2>
+    <h2><span class="num">04</span> 지역업체 광고·협업 문의</h2>
     <div class="card">
       <p class="contact-copy">강릉 지역 업체의 숙소·식당 소개와 광고·협업 문의를 받습니다.</p>
       <a class="btn gold" id="adInquiry" data-slot="ad_inquiry" href="mailto:kyotei22@gmail.com">
@@ -427,9 +409,10 @@
   <!-- 고지 -->
   <footer class="foot">
     <p>이 페이지의 사진은 실제 방문 사진이 아닌 <strong>AI 연출 이미지</strong>입니다.</p>
-    <p><strong>[제휴광고]</strong> 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
-    <p>가격·평점·영업시간은 <span data-verified>2026-12-29 조회 기준</span>이며 방문·구매 전에 꼭 확인해 주세요.</p>
-    <p>소개한 밀키트 2종은 동화가든 공식 판매 제품과 별개의 상품입니다. 동화가든 본점은 매주 수요일 휴무이며, 대표 메뉴는 매장 오픈 시간과 주문 가능 시간이 다를 수 있습니다.</p>
+    <p id="footAffStrong" hidden><strong>[제휴광고]</strong> 이 게시물의 일부 링크를 통해 예약하거나 구매하시면 운영자가 일정액의 수수료를 받을 수 있습니다.</p>
+    <p id="footAffCalm">현재 등록된 제휴 링크는 없으며, 추후 숙박 예약 제휴 링크가 연결되면 일정액의 수수료가 발생할 수 있습니다.</p>
+    <p>가격·평점·영업시간은 <span data-verified>2026-12-29 조회 기준</span>이며 방문 전에 꼭 확인해 주세요.</p>
+    <p>동화가든 본점은 매주 수요일 휴무이며, 대표 메뉴는 매장 오픈 시간과 주문 가능 시간이 다를 수 있습니다.</p>
     <p class="brand-foot"><strong>한끼한밤</strong> · @hankki.hanbam</p>
     <p class="brand-slogan">맛있는 한 끼, 설레는 하룻밤</p>
     <p class="tiny">강릉 1박 2일 · 짬뽕순두부 링크 허브 · 프로필 링크 '강릉 01'</p>
@@ -444,19 +427,14 @@
   var PREVIEW_KEY = "gg_ep01_hub_v2_preview_clicks";   // 미리보기/테스트 클릭 수 전용 (links.json 링크는 저장하지 않음)
   var UTM_KEY = "gg_ep01_hub_v2_utm";                   // sessionStorage: 유입 경로 기억
 
-  var SLOT_IDS = ["donghwa", "stjohn", "skybay", "kit_gomgom", "kit_mychef", "ad_inquiry"];
-  var LINK_SLOT_IDS = ["donghwa", "stjohn", "skybay", "kit_gomgom", "kit_mychef"];
-  var PARTNER_SLOT_IDS = ["stjohn", "skybay", "kit_gomgom", "kit_mychef"];
-
-  var URL_COUPANG_GOMGOM = "https://www.coupang.com/np/search?q=%ED%95%9C%EC%8B%9D%EA%B3%B3%EA%B0%84%20%EA%B0%95%EB%A6%89%EC%8B%9D%20%EC%A7%AC%EB%BD%95%20%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C%20830g";
-  var URL_COUPANG_SOYBEEF = "https://www.coupang.com/np/search?q=%EB%A7%88%EC%9D%B4%EC%85%B0%ED%94%84%20%EB%B6%81%EC%B0%BD%EB%8F%99%20%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%88%9C%EB%91%90%EB%B6%80%EC%B0%8C%EA%B0%9C%20%EB%B0%80%ED%82%A4%ED%8A%B8%202%EC%9D%B8%EB%B6%84%20620g";
+  var SLOT_IDS = ["donghwa", "stjohn", "skybay", "ad_inquiry"];
+  var LINK_SLOT_IDS = ["donghwa", "stjohn", "skybay"];
+  var PARTNER_SLOT_IDS = ["stjohn", "skybay"];
 
   var SLOT_META = {
     donghwa:    { label:"동화가든 본점 · 카카오맵",              def:"http://place.map.kakao.com/7846414" },
     stjohn:     { label:"세인트존스호텔",                        def:"http://place.map.kakao.com/1613530490" },
     skybay:     { label:"스카이베이호텔 경포",                    def:"http://place.map.kakao.com/27507368" },
-    kit_gomgom: { label:"한식곳간 강릉식 짬뽕 순두부찌개 830g", def:URL_COUPANG_GOMGOM },
-    kit_mychef: { label:"마이셰프 북창동 소고기 순두부찌개 밀키트 2인분 620g", def:URL_COUPANG_SOYBEEF },
     ad_inquiry: { label:"📩 지역업체 광고·협업 문의",              def:"" }
   };
 
@@ -470,9 +448,7 @@
       slots: {
         donghwa:    { url:"http://place.map.kakao.com/7846414", affiliate:false, label:"카카오맵 지도 보기" },
         stjohn:     { url:"http://place.map.kakao.com/1613530490", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
-        skybay:     { url:"http://place.map.kakao.com/27507368", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" },
-        kit_gomgom: { url:URL_COUPANG_GOMGOM, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" },
-        kit_mychef: { url:URL_COUPANG_SOYBEEF, affiliate:false, label:"쿠팡에서 보기", partnerLabel:"쿠팡에서 현재 가격 확인하기" }
+        skybay:     { url:"http://place.map.kakao.com/27507368", affiliate:false, label:"지도·정보 보기", partnerLabel:"객실 가격·예약 확인하기" }
       }
     };
   }
@@ -629,6 +605,16 @@
     for(var k=0;k<stamps.length;k++){
       stamps[k].textContent = data.verifiedAt + " 조회 기준";
     }
+    applyDisclosure();
+  }
+
+  /* ── 제휴 고지: affiliate:true 링크가 1개 이상일 때만 [제휴광고] 문구, 없으면 담백한 안내 ── */
+  function applyDisclosure(){
+    var on = partnerCount() > 0;
+    var strong = [document.getElementById("affNoteStrong"), document.getElementById("footAffStrong")];
+    var calm = [document.getElementById("affNoteCalm"), document.getElementById("footAffCalm")];
+    for(var i=0;i<strong.length;i++){ if(strong[i]) strong[i].hidden = !on; }
+    for(var j=0;j<calm.length;j++){ if(calm[j]) calm[j].hidden = on; }
   }
 
   /* ── 클릭: 미리보기 카운트(localStorage) + GA4 이벤트 ── */
