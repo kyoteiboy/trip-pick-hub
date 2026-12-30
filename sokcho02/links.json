@@ -1,7 +1,7 @@
 {
   "episode": "ep02-sokcho",
   "verifiedAt": "2026-12-30",
-  "affiliateActive": false,
+  "affiliateActive": true,
   "ga4MeasurementId": "G-W44Z31K57D",
   "contactEmail": "kyotei22@gmail.com",
   "slots": {
@@ -11,14 +11,14 @@
       "label": "카카오맵 지도 보기"
     },
     "marinabay": {
-      "url": "http://place.map.kakao.com/1815653016",
-      "affiliate": false,
+      "url": "https://www.trip.com/hotels/sokcho-si-hotel-detail-62416970/sokcho-marina-bay-hotel/?Allianceid=11891524&SID=339407958&trip_sub1=sokcho02_marinabay&trip_sub3=D22890030",
+      "affiliate": true,
       "label": "지도·정보 보기",
       "partnerLabel": "객실 가격·예약 확인하기"
     },
     "ramada": {
-      "url": "http://place.map.kakao.com/27436368",
-      "affiliate": false,
+      "url": "https://www.trip.com/hotels/sokcho-si-hotel-detail-6107210/ramada-sokcho/?Allianceid=11891524&SID=339407958&trip_sub1=sokcho02_ramada&trip_sub3=D22890093",
+      "affiliate": true,
       "label": "지도·정보 보기",
       "partnerLabel": "객실 가격·예약 확인하기"
     }

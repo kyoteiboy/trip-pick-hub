@@ -1,7 +1,7 @@
 {
   "episode": "ep04-sacheon",
   "verifiedAt": "2026-12-30",
-  "affiliateActive": false,
+  "affiliateActive": true,
   "ga4MeasurementId": "G-W44Z31K57D",
   "contactEmail": "kyotei22@gmail.com",
   "slots": {
@@ -11,14 +11,14 @@
       "label": "카카오맵 지도 보기"
     },
     "chonpines": {
-      "url": "http://place.map.kakao.com/1662632917",
-      "affiliate": false,
+      "url": "https://www.trip.com/hotels/gangneung-si-hotel-detail-92096735/chonpines-ocean-suite/?Allianceid=11891524&SID=339407958&trip_sub1=sacheon04_chonpines&trip_sub3=D22890114",
+      "affiliate": true,
       "label": "지도·정보 보기",
       "partnerLabel": "객실 가격·예약 확인하기"
     },
     "lamer": {
-      "url": "http://place.map.kakao.com/1638837745",
-      "affiliate": false,
+      "url": "https://www.trip.com/hotels/gangneung-si-hotel-detail-58613941/gangneung-kyungpodae-la-mer-hotel/?Allianceid=11891524&SID=339407958&trip_sub1=sacheon04_lamer&trip_sub3=D22890156",
+      "affiliate": true,
       "label": "지도·정보 보기",
       "partnerLabel": "객실 가격·예약 확인하기"
     }
